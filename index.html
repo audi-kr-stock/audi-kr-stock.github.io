@@ -1,0 +1,589 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Audi Korea · В наличии</title>
+<meta name="description" content="Автомобили Audi в наличии с немедленной выдачей в Корее: комплектации, цвета, опции и цены в вонах. Обновляется ежедневно.">
+<meta name="theme-color" content="#111216">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Audi Korea · В наличии">
+<meta property="og:title" content="Audi Korea · В наличии">
+<meta property="og:description" content="Актуальный складской запас Audi в Корее с немедленной выдачей: комплектации, цвета, опции и цены. Обновляется ежедневно.">
+<meta property="og:url" content="https://audi-kr-stock.github.io/">
+<meta property="og:locale" content="ru_RU">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23111216'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%23e0001b' stroke-width='3'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#f4f2ed;
+    --panel:#ffffff;
+    --ink:#141518;
+    --ink2:#3c3f46;
+    --muted:#74777f;
+    --line:#e6e2d9;
+    --line2:#efebe3;
+    --red:#c40018;
+    --red-dark:#9c0013;
+    --radius:18px;
+    --shadow:0 1px 2px rgba(17,18,22,.04), 0 8px 24px rgba(17,18,22,.05);
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Liberation Sans","Noto Sans",sans-serif;
+    font-size:16px;
+    line-height:1.45;
+    -webkit-font-smoothing:antialiased;
+  }
+  button,input,select{font-family:inherit}
+  .wrap{max-width:1180px;margin:0 auto;padding:14px 14px 56px}
+  @media(min-width:720px){ .wrap{padding:28px 24px 72px} }
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;
+    overflow:hidden;
+    background:radial-gradient(120% 130% at 100% 0%, #2b0a10 0%, #15161b 46%, #101115 100%);
+    color:#fff;
+    border-radius:24px;
+    padding:22px 20px 20px;
+    box-shadow:0 18px 40px rgba(15,16,20,.18);
+  }
+  @media(min-width:720px){ .hero{padding:34px 34px 28px} }
+  .hero::after{
+    content:"";position:absolute;right:-90px;top:-100px;width:280px;height:280px;border-radius:50%;
+    background:radial-gradient(circle, rgba(196,0,24,.40), rgba(196,0,24,0) 68%);
+    pointer-events:none;
+  }
+  .hero-top{display:flex;align-items:center;gap:10px;position:relative;z-index:1}
+  .rings{width:64px;height:23px;display:block;color:#e0001b;flex:0 0 auto}
+  .kicker{
+    font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+    color:rgba(255,255,255,.60);
+  }
+  .hero h1{
+    position:relative;z-index:1;
+    margin:14px 0 10px;
+    font-size:clamp(2rem, 7.6vw, 3.35rem);
+    line-height:1.03;
+    letter-spacing:-.03em;
+    font-weight:800;
+  }
+  .hero h1 span{color:#ff4b5e;white-space:nowrap}
+  .hero .lead{
+    position:relative;z-index:1;
+    margin:0;
+    max-width:620px;
+    color:rgba(255,255,255,.74);
+    font-size:.95rem;
+    line-height:1.55;
+  }
+  .stats{
+    position:relative;z-index:1;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:10px;
+    margin-top:20px;
+  }
+  .stat{
+    background:rgba(255,255,255,.07);
+    border:1px solid rgba(255,255,255,.11);
+    border-radius:14px;
+    padding:11px 14px 12px;
+    min-width:0;
+  }
+  .stat-wide{grid-column:1 / -1}
+  @media(min-width:720px){
+    .stats{grid-template-columns:auto auto auto;max-width:820px}
+    .stat-wide{grid-column:auto}
+  }
+  .stat-k{
+    display:block;
+    font-size:.72rem;
+    font-weight:700;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+    color:rgba(255,255,255,.56);
+    margin-bottom:4px;
+  }
+  .stat-k.plain{text-transform:none;letter-spacing:.02em;font-size:.76rem}
+  .stat-v{
+    display:block;
+    font-size:1.5rem;
+    font-weight:800;
+    letter-spacing:-.02em;
+    line-height:1.18;
+    font-variant-numeric:tabular-nums;
+    white-space:nowrap;
+  }
+  .stat-v .unit{font-size:.72em;font-weight:700;margin-left:3px;color:rgba(255,255,255,.76)}
+  .stat-v.date{font-size:1.02rem;font-weight:700;letter-spacing:0;white-space:normal}
+
+  /* ---------- Price note ---------- */
+  .note{
+    margin:14px 0 0;
+    padding:11px 14px;
+    border:1px solid var(--line);
+    border-left:3px solid var(--red);
+    background:#fbfaf7;
+    border-radius:10px;
+    font-size:.8rem;
+    line-height:1.58;
+    color:var(--ink2);
+  }
+  .note b{color:var(--ink);font-weight:700}
+
+  /* ---------- Controls ---------- */
+  .controls{margin-top:18px}
+  .search{position:relative}
+  .search svg{
+    position:absolute;left:14px;top:50%;transform:translateY(-50%);
+    width:18px;height:18px;color:#8d9097;pointer-events:none;
+  }
+  .search input{
+    width:100%;height:48px;
+    border:1px solid var(--line);border-radius:14px;background:var(--panel);
+    padding:0 14px 0 42px;
+    font-size:1rem;color:var(--ink);outline:none;
+    box-shadow:var(--shadow);
+    -webkit-appearance:none;appearance:none;
+  }
+  .search input::placeholder{color:#999ca3}
+  .search input:focus{border-color:var(--ink);box-shadow:0 0 0 3px rgba(17,18,22,.08)}
+
+  .chips{
+    display:flex;gap:8px;overflow-x:auto;
+    padding:12px 2px 4px;margin:0 -2px;
+    scrollbar-width:none;-webkit-overflow-scrolling:touch;
+  }
+  .chips::-webkit-scrollbar{display:none}
+  .chip{
+    flex:0 0 auto;
+    display:inline-flex;align-items:center;gap:6px;
+    height:38px;padding:0 14px;
+    border:1px solid var(--line);background:var(--panel);border-radius:999px;
+    font-size:.86rem;font-weight:700;color:var(--ink2);
+    cursor:pointer;white-space:nowrap;
+    transition:background .12s ease,color .12s ease,border-color .12s ease;
+  }
+  .chip .n{font-weight:600;font-size:.76rem;color:var(--muted);font-variant-numeric:tabular-nums}
+  .chip:hover{border-color:#c9c4b8}
+  .chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+  .chip.on .n{color:rgba(255,255,255,.68)}
+
+  .toolbar{
+    display:flex;flex-wrap:wrap;gap:10px;align-items:center;
+    justify-content:space-between;margin-top:8px;
+  }
+  .seg{display:inline-flex;background:#e8e4db;border-radius:12px;padding:3px;gap:2px}
+  .seg button{
+    border:0;background:transparent;height:34px;padding:0 12px;border-radius:9px;
+    font-size:.8rem;font-weight:700;color:var(--ink2);cursor:pointer;white-space:nowrap;
+  }
+  .seg button.on{background:var(--panel);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.09)}
+  .sort{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;color:var(--muted);font-weight:600}
+  .sort-box{position:relative;display:inline-flex}
+  .sort-box select{
+    height:40px;border:1px solid var(--line);border-radius:12px;background:var(--panel);
+    padding:0 34px 0 12px;
+    font-size:.84rem;font-weight:700;color:var(--ink);
+    -webkit-appearance:none;appearance:none;cursor:pointer;outline:none;
+  }
+  .sort-box select:focus{border-color:var(--ink)}
+  .sort-box::after{
+    content:"";position:absolute;right:14px;top:50%;
+    width:7px;height:7px;border-right:2px solid var(--ink2);border-bottom:2px solid var(--ink2);
+    transform:translateY(-68%) rotate(45deg);pointer-events:none;
+  }
+
+  .result{
+    margin:12px 2px 10px;
+    font-size:.82rem;color:var(--muted);
+    font-variant-numeric:tabular-nums;
+  }
+  .result b{color:var(--ink);font-weight:700}
+
+  /* ---------- Cards ---------- */
+  .cards{display:grid;grid-template-columns:1fr;gap:12px}
+  @media(min-width:760px){ .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px} }
+  .card{
+    display:flex;flex-direction:column;min-width:0;
+    background:var(--panel);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:15px 15px 13px;
+    box-shadow:var(--shadow);
+  }
+  .card-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+  .model-badge{
+    display:inline-flex;align-items:center;height:26px;padding:0 10px;border-radius:8px;
+    background:#f0ede6;color:var(--ink);
+    font-size:.72rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap;
+  }
+  .qty{
+    display:inline-flex;align-items:center;height:26px;padding:0 10px;border-radius:999px;
+    background:#fdeef0;border:1px solid #f5d1d7;color:var(--red-dark);
+    font-size:.76rem;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums;
+  }
+  .trim{margin:0 0 1px;font-size:1.1rem;line-height:1.26;font-weight:800;letter-spacing:-.015em}
+  .sub{margin:0 0 10px;font-size:.78rem;color:var(--muted)}
+  .colors{
+    display:grid;gap:5px;
+    margin:0 0 11px;padding:9px 11px;
+    background:#faf8f4;border:1px solid var(--line2);border-radius:12px;
+  }
+  .color{display:flex;align-items:center;gap:7px;flex-wrap:wrap;font-size:.82rem;min-width:0}
+  .dot{
+    flex:0 0 auto;width:14px;height:14px;border-radius:50%;
+    box-shadow:inset 0 0 0 1px rgba(0,0,0,.2), 0 0 0 1px rgba(255,255,255,.8);
+  }
+  .c-k{color:var(--muted);font-size:.76rem}
+  .c-v{font-weight:700;color:var(--ink);overflow-wrap:anywhere}
+
+  .price{margin-top:auto;border-top:1px dashed var(--line);padding-top:9px}
+  .prow{
+    display:flex;align-items:baseline;justify-content:space-between;gap:12px;
+    padding:2px 0;font-size:.84rem;font-variant-numeric:tabular-nums;
+  }
+  .prow .k{color:var(--muted);font-size:.78rem;font-weight:600;white-space:nowrap}
+  .prow .val{color:var(--ink);font-weight:700;white-space:nowrap;text-align:right}
+  .prow.opt .val{color:var(--ink2);font-weight:600}
+  .prow.opt .none{color:var(--muted);font-weight:500}
+  .prow.total{border-top:1px solid var(--line);margin-top:6px;padding-top:8px}
+  .prow.total .k{color:var(--ink);font-size:.84rem;font-weight:800}
+  .prow.total .val{font-size:1.2rem;font-weight:800;letter-spacing:-.02em}
+  .opt-list{list-style:none;margin:2px 0 4px;padding:0;display:flex;flex-direction:column;gap:3px}
+  .opt-list li{position:relative;padding-left:12px;font-size:.78rem;line-height:1.38;color:var(--ink2)}
+  .opt-list li::before{
+    content:"";position:absolute;left:1px;top:.5em;width:4px;height:4px;border-radius:50%;background:var(--red);
+  }
+
+  .state{
+    grid-column:1 / -1;
+    padding:36px 16px;text-align:center;color:var(--muted);font-size:.9rem;
+  }
+
+  /* ---------- Footer ---------- */
+  .foot{
+    margin:28px 2px 0;padding-top:14px;border-top:1px solid var(--line);
+    color:var(--muted);font-size:.75rem;line-height:1.65;
+  }
+  .foot p{margin:0 0 4px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="hero-top">
+      <svg class="rings" viewBox="0 0 264.583 93.418" aria-hidden="true" focusable="false">
+        <g fill="currentColor" fill-rule="evenodd">
+          <path d="M0 46.709 A46.709 46.709 0 1 0 93.418 46.709 A46.709 46.709 0 1 0 0 46.709 Z M9.191 46.709 A37.518 37.518 0 1 1 84.227 46.709 A37.518 37.518 0 1 1 9.191 46.709 Z"/>
+          <path d="M56.653 46.709 A46.709 46.709 0 1 0 150.071 46.709 A46.709 46.709 0 1 0 56.653 46.709 Z M65.844 46.709 A37.518 37.518 0 1 1 140.880 46.709 A37.518 37.518 0 1 1 65.844 46.709 Z"/>
+          <path d="M113.306 46.709 A46.709 46.709 0 1 0 206.724 46.709 A46.709 46.709 0 1 0 113.306 46.709 Z M122.497 46.709 A37.518 37.518 0 1 1 197.533 46.709 A37.518 37.518 0 1 1 122.497 46.709 Z"/>
+          <path d="M169.959 46.709 A46.709 46.709 0 1 0 263.377 46.709 A46.709 46.709 0 1 0 169.959 46.709 Z M179.150 46.709 A37.518 37.518 0 1 1 254.186 46.709 A37.518 37.518 0 1 1 179.150 46.709 Z"/>
+        </g>
+      </svg>
+      <span class="kicker">Audi Korea · складской запас</span>
+    </div>
+    <h1>Audi Korea · <span>В наличии</span></h1>
+    <p class="lead">Автомобили в наличии с немедленной выдачей в Корее. Актуальный список комплектаций, цветов, опций и цен.</p>
+    <div class="stats">
+      <div class="stat">
+        <span class="stat-k">В наличии</span>
+        <span class="stat-v"><span id="statUnits">—</span><span class="unit">шт.</span></span>
+      </div>
+      <div class="stat">
+        <span class="stat-k">Модели</span>
+        <span class="stat-v" id="statModels">—</span>
+      </div>
+      <div class="stat stat-wide">
+        <span class="stat-k plain">Обновлено:</span>
+        <span class="stat-v date" id="statUpdated">—</span>
+      </div>
+    </div>
+  </header>
+
+  <p class="note">
+    <b>О ценах.</b> Базовая цена — рекомендованная розничная цена Audi Korea с учётом НДС и 5% индивидуального потребительского налога.
+    Стоимость опций указана по актуальному стоку. <b>Итого</b> = базовая цена + опции; суммы даны для ориентира до применения индивидуальных условий и промоакций.
+  </p>
+
+  <section class="controls" aria-label="Поиск и фильтры">
+    <div class="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+        <circle cx="11" cy="11" r="7"></circle>
+        <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+      </svg>
+      <input id="search" type="search" placeholder="Поиск: модель, цвет, опция" autocomplete="off" aria-label="Поиск: модель, цвет, опция">
+    </div>
+
+    <div class="chips" id="modelChips" role="group" aria-label="Модель"></div>
+
+    <div class="toolbar">
+      <div class="seg" id="optFilter" role="group" aria-label="Фильтр по опциям">
+        <button type="button" data-opt="all" class="on" aria-pressed="true">Все</button>
+        <button type="button" data-opt="with" aria-pressed="false">С опциями</button>
+        <button type="button" data-opt="without" aria-pressed="false">Без опций</button>
+      </div>
+      <label class="sort">
+        <span>Сортировка</span>
+        <span class="sort-box">
+          <select id="sort" aria-label="Сортировка">
+            <option value="model">По модели</option>
+            <option value="priceAsc">Цена ↑</option>
+            <option value="priceDesc">Цена ↓</option>
+            <option value="qty">Больше в наличии</option>
+          </select>
+        </span>
+      </label>
+    </div>
+
+    <p class="result" id="resultLine" aria-live="polite"></p>
+  </section>
+
+  <main class="cards" id="cards">
+    <div class="state">Загрузка данных…</div>
+  </main>
+
+  <footer class="foot">
+    <p>Данные обновляются ежедневно около 09:00 (KST). Наличие и цены могут измениться в любой момент.</p>
+    <p>Цены указаны в корейских вонах (₩) с учётом НДС. Базовая цена — рекомендованная розничная цена Audi Korea с 5% индивидуальным потребительским налогом; стоимость опций — по данным актуального стока.</p>
+  </footer>
+
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  var DATA = null;
+  var GROUPS = [];
+  var RANK = {};
+  var state = { q: '', model: 'all', opt: 'all', sort: 'model' };
+
+  var $ = function (sel) { return document.querySelector(sel); };
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
+  function fmtWon(n) {
+    if (n == null || isNaN(n)) return 'Цена по запросу';
+    return String(Math.round(Number(n))).replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' ₩';
+  }
+
+  function plural(n, one, few, many) {
+    var n10 = n % 10, n100 = n % 100;
+    if (n10 === 1 && n100 !== 11) return one;
+    if (n10 >= 2 && n10 <= 4 && (n100 < 12 || n100 > 14)) return few;
+    return many;
+  }
+
+  function searchText(g) {
+    var opts = g.options.map(function (o) { return o.ru; }).join(' ');
+    return [g.model, g.trim, String(g.year), g.year + ' г.', g.ext.ru, g.int.ru, opts].join(' ').toLowerCase();
+  }
+
+  function matchesBase(g, q) {
+    if (state.opt === 'with' && g.options.length === 0) return false;
+    if (state.opt === 'without' && g.options.length > 0) return false;
+    if (q && searchText(g).indexOf(q) === -1) return false;
+    return true;
+  }
+
+  function byModel(a, b) {
+    var ra = RANK[a.model] == null ? 99 : RANK[a.model];
+    var rb = RANK[b.model] == null ? 99 : RANK[b.model];
+    if (ra !== rb) return ra - rb;
+    if (a.model !== b.model) return a.model < b.model ? -1 : 1;
+    if (a.trim !== b.trim) return a.trim < b.trim ? -1 : 1;
+    if (a.year !== b.year) return a.year - b.year;
+    var ta = a.totalPrice == null ? Infinity : a.totalPrice;
+    var tb = b.totalPrice == null ? Infinity : b.totalPrice;
+    if (ta !== tb) return ta - tb;
+    if (a.ext.ru !== b.ext.ru) return a.ext.ru < b.ext.ru ? -1 : 1;
+    if (a.int.ru !== b.int.ru) return a.int.ru < b.int.ru ? -1 : 1;
+    var oa = a.optionPrice == null ? Infinity : a.optionPrice;
+    var ob = b.optionPrice == null ? Infinity : b.optionPrice;
+    return oa - ob;
+  }
+
+  function sorter() {
+    if (state.sort === 'priceAsc') {
+      return function (a, b) {
+        var ta = a.totalPrice == null ? Infinity : a.totalPrice;
+        var tb = b.totalPrice == null ? Infinity : b.totalPrice;
+        return (ta - tb) || byModel(a, b);
+      };
+    }
+    if (state.sort === 'priceDesc') {
+      return function (a, b) {
+        var ta = a.totalPrice == null ? -Infinity : a.totalPrice;
+        var tb = b.totalPrice == null ? -Infinity : b.totalPrice;
+        return (tb - ta) || byModel(a, b);
+      };
+    }
+    if (state.sort === 'qty') {
+      return function (a, b) { return (b.qty - a.qty) || byModel(a, b); };
+    }
+    return byModel;
+  }
+
+  function quantityOf(list) {
+    return list.reduce(function (sum, g) { return sum + g.qty; }, 0);
+  }
+
+  function renderHero() {
+    var m = DATA.meta;
+    $('#statUnits').textContent = String(m.totalUnits);
+    $('#statModels').textContent = m.models.length + ' ' + plural(m.models.length, 'модель', 'модели', 'моделей');
+    $('#statUpdated').textContent = m.updated;
+  }
+
+  function renderModelChips() {
+    var q = state.q.trim().toLowerCase();
+    var baseList = GROUPS.filter(function (g) { return matchesBase(g, q); });
+    var counts = {};
+    baseList.forEach(function (g) { counts[g.model] = (counts[g.model] || 0) + g.qty; });
+
+    var html = '';
+    var allUnits = quantityOf(baseList);
+    html += chipHTML('all', 'Все', allUnits);
+    DATA.meta.models.forEach(function (m) {
+      html += chipHTML(m.id, m.id, counts[m.id] || 0);
+    });
+    $('#modelChips').innerHTML = html;
+
+    Array.prototype.forEach.call($('#modelChips').querySelectorAll('.chip'), function (btn) {
+      btn.addEventListener('click', function () {
+        state.model = btn.getAttribute('data-model');
+        render();
+      });
+    });
+  }
+
+  function chipHTML(id, label, units) {
+    var on = state.model === id ? ' on' : '';
+    return '<button type="button" class="chip' + on + '" data-model="' + esc(id) + '" aria-pressed="' + (on ? 'true' : 'false') + '">' +
+      esc(label) + '<span class="n">' + units + '</span></button>';
+  }
+
+  function cardHTML(g) {
+    var hasOpts = g.options.length > 0;
+    var optVal;
+    if (!hasOpts) {
+      optVal = '<span class="val none">Без опций</span>';
+    } else if (g.optionPrice === 0) {
+      optVal = '<span class="val">без доплаты</span>';
+    } else {
+      optVal = '<span class="val">+' + fmtWon(g.optionPrice) + '</span>';
+    }
+    var optList = hasOpts
+      ? '<ul class="opt-list">' + g.options.map(function (o) { return '<li>' + esc(o.ru) + '</li>'; }).join('') + '</ul>'
+      : '';
+    var baseVal = g.priceVerified ? fmtWon(g.basePrice) : 'Цена по запросу';
+    var totalVal = g.priceVerified ? fmtWon(g.totalPrice) : 'Цена по запросу';
+
+    return '<article class="card">' +
+      '<div class="card-head">' +
+        '<span class="model-badge">' + esc(g.model) + '</span>' +
+        '<span class="qty">В наличии: ' + g.qty + ' шт.</span>' +
+      '</div>' +
+      '<h2 class="trim">' + esc(g.trim) + '</h2>' +
+      '<p class="sub">' + esc(g.year) + ' г.</p>' +
+      '<div class="colors">' +
+        '<div class="color"><span class="dot" style="background:' + esc(g.ext.hex) + '"></span>' +
+          '<span class="c-k">Цвет кузова</span><span class="c-v">' + esc(g.ext.ru) + '</span></div>' +
+        '<div class="color"><span class="dot" style="background:' + esc(g.int.hex) + '"></span>' +
+          '<span class="c-k">Цвет салона</span><span class="c-v">' + esc(g.int.ru) + '</span></div>' +
+      '</div>' +
+      '<div class="price">' +
+        '<div class="prow"><span class="k">Базовая цена</span><span class="val">' + esc(baseVal) + '</span></div>' +
+        '<div class="prow opt"><span class="k">Опции</span>' + optVal + '</div>' +
+        optList +
+        '<div class="prow total"><span class="k">Итого</span><span class="val">' + esc(totalVal) + '</span></div>' +
+      '</div>' +
+    '</article>';
+  }
+
+  function renderCards() {
+    var q = state.q.trim().toLowerCase();
+    var list = GROUPS.filter(function (g) {
+      if (state.model !== 'all' && g.model !== state.model) return false;
+      return matchesBase(g, q);
+    });
+    list.sort(sorter());
+
+    var cardsEl = $('#cards');
+    if (!list.length) {
+      cardsEl.innerHTML = '<div class="state">Ничего не найдено. Измените запрос или фильтры.</div>';
+    } else {
+      cardsEl.innerHTML = list.map(cardHTML).join('');
+    }
+
+    var units = quantityOf(list);
+    $('#resultLine').innerHTML = 'Показано: <b>' + list.length + '</b> ' +
+      plural(list.length, 'позиция', 'позиции', 'позиций') +
+      ' · <b>' + units + '</b> шт.';
+  }
+
+  function render() {
+    renderModelChips();
+    renderCards();
+  }
+
+  function bind() {
+    $('#search').addEventListener('input', function (e) {
+      state.q = e.target.value || '';
+      render();
+    });
+
+    Array.prototype.forEach.call($('#optFilter').querySelectorAll('button'), function (btn) {
+      btn.addEventListener('click', function () {
+        state.opt = btn.getAttribute('data-opt');
+        Array.prototype.forEach.call($('#optFilter').querySelectorAll('button'), function (b) {
+          var on = b === btn;
+          b.classList.toggle('on', on);
+          b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        render();
+      });
+    });
+
+    $('#sort').addEventListener('change', function (e) {
+      state.sort = e.target.value;
+      renderCards();
+    });
+  }
+
+  function init() {
+    DATA.meta.models.forEach(function (m, i) { RANK[m.id] = i; });
+    GROUPS = DATA.groups.slice();
+    renderHero();
+    bind();
+    render();
+  }
+
+  fetch('./stock.json', { cache: 'no-store' })
+    .then(function (r) {
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.json();
+    })
+    .then(function (d) {
+      DATA = d;
+      init();
+    })
+    .catch(function (err) {
+      $('#cards').innerHTML = '<div class="state">Не удалось загрузить данные о наличии. Обновите страницу.</div>';
+      console.error(err);
+    });
+})();
+</script>
+</body>
+</html>

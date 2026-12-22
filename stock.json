@@ -1,0 +1,3276 @@
+{
+ "meta": {
+  "updated": "22.12.2026, 11:24 KST",
+  "totalUnits": 289,
+  "totalGroups": 121,
+  "models": [
+   {
+    "id": "A3",
+    "units": 14
+   },
+   {
+    "id": "A5",
+    "units": 19
+   },
+   {
+    "id": "A6",
+    "units": 140
+   },
+   {
+    "id": "A6 e-tron",
+    "units": 3
+   },
+   {
+    "id": "A8",
+    "units": 6
+   },
+   {
+    "id": "Q3",
+    "units": 68
+   },
+   {
+    "id": "Q5",
+    "units": 25
+   },
+   {
+    "id": "Q7",
+    "units": 10
+   },
+   {
+    "id": "RS3",
+    "units": 1
+   },
+   {
+    "id": "RSQ8",
+    "units": 3
+   }
+  ],
+  "currency": "KRW",
+  "taxBasis": "5%"
+ },
+ "groups": [
+  {
+   "model": "A3",
+   "trim": "A3 40 TFSI Premium",
+   "year": 2026,
+   "ext": {
+    "code": "2Y2Y",
+    "ru": "Ледниковый белый",
+    "hex": "#E9EBEB"
+   },
+   "int": {
+    "code": "EI",
+    "ru": "Чёрный",
+    "hex": "#17171B"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 52100000,
+   "totalPrice": 52100000,
+   "priceVerified": true,
+   "qty": 4,
+   "id": 1
+  },
+  {
+   "model": "A3",
+   "trim": "A3 40 TFSI Premium",
+   "year": 2026,
+   "ext": {
+    "code": "6Y6Y",
+    "ru": "Серый Дайтона",
+    "hex": "#6D7175"
+   },
+   "int": {
+    "code": "EI",
+    "ru": "Чёрный",
+    "hex": "#17171B"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 52100000,
+   "totalPrice": 52100000,
+   "priceVerified": true,
+   "qty": 7,
+   "id": 2
+  },
+  {
+   "model": "A3",
+   "trim": "A3 40 TFSI Premium",
+   "year": 2026,
+   "ext": {
+    "code": "2D2D",
+    "ru": "Синий Наварра",
+    "hex": "#2A4A7B"
+   },
+   "int": {
+    "code": "EI",
+    "ru": "Чёрный",
+    "hex": "#17171B"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 52100000,
+   "totalPrice": 52100000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 3
+  },
+  {
+   "model": "A3",
+   "trim": "A3 40 TFSI qu Premium",
+   "year": 2026,
+   "ext": {
+    "code": "6Y6Y",
+    "ru": "Серый Дайтона",
+    "hex": "#6D7175"
+   },
+   "int": {
+    "code": "EI",
+    "ru": "Чёрный",
+    "hex": "#17171B"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 55100000,
+   "totalPrice": 55100000,
+   "priceVerified": true,
+   "qty": 2,
+   "id": 4
+  },
+  {
+   "model": "A5",
+   "trim": "A5 40 TFSI Advanced",
+   "year": 2026,
+   "ext": {
+    "code": "2Y2Y",
+    "ru": "Ледниковый белый",
+    "hex": "#E9EBEB"
+   },
+   "int": {
+    "code": "IP",
+    "ru": "Коричневый (мускатный орех)",
+    "hex": "#6D4A33"
+   },
+   "optionRaw": "IP(410,000)",
+   "options": [
+    {
+     "key": "IP",
+     "ru": "Пакет коричневых сидений Nutmeg Brown"
+    }
+   ],
+   "optionPrice": 410000,
+   "basePrice": 59900000,
+   "totalPrice": 60310000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 5
+  },
+  {
+   "model": "A5",
+   "trim": "A5 40 TFSI Advanced",
+   "year": 2026,
+   "ext": {
+    "code": "0E0E",
+    "ru": "Чёрный мифос",
+    "hex": "#1B1B1E"
+   },
+   "int": {
+    "code": "IP",
+    "ru": "Коричневый (мускатный орех)",
+    "hex": "#6D4A33"
+   },
+   "optionRaw": "IP(410,000)",
+   "options": [
+    {
+     "key": "IP",
+     "ru": "Пакет коричневых сидений Nutmeg Brown"
+    }
+   ],
+   "optionPrice": 410000,
+   "basePrice": 59900000,
+   "totalPrice": 60310000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 6
+  },
+  {
+   "model": "A5",
+   "trim": "A5 40 TFSI Advanced",
+   "year": 2026,
+   "ext": {
+    "code": "2Y2Y",
+    "ru": "Ледниковый белый",
+    "hex": "#E9EBEB"
+   },
+   "int": {
+    "code": "FW",
+    "ru": "Чёрный",
+    "hex": "#17171B"
+   },
+   "optionRaw": "HEAD-UP+DISPLAY(2,810,000)",
+   "options": [
+    {
+     "key": "HEAD-UP",
+     "ru": "Проекционный дисплей (HUD)"
+    },
+    {
+     "key": "DISPLAY",
+     "ru": "Экран для пассажира 10.9″"
+    }
+   ],
+   "optionPrice": 2810000,
+   "basePrice": 59900000,
+   "totalPrice": 62710000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 7
+  },
+  {
+   "model": "A5",
+   "trim": "A5 40 TFSI S-line",
+   "year": 2026,
+   "ext": {
+    "code": "2Y2Y",
+    "ru": "Ледниковый белый",
+    "hex": "#E9EBEB"
+   },
+   "int": {
+    "code": "FW",
+    "ru": "Чёрный",
+    "hex": "#17171B"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 65900000,
+   "totalPrice": 65900000,
+   "priceVerified": true,
+   "qty": 2,
+   "id": 8
+  },
+  {
+   "model": "A5",
+   "trim": "A5 40 TFSI S-line",
+   "year": 2026,
+   "ext": {
+    "code": "H3H3",
+    "ru": "Синий Горизонт",
+    "hex": "#687A88"
+   },
+   "int": {
+    "code": "FW",
+    "ru": "Чёрный",
+    "hex": "#17171B"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 65900000,
+   "totalPrice": 65900000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 9
+  },
+  {
+   "model": "A5",
+   "trim": "A5 40 TFSI S-line",
+   "year": 2026,
+   "ext": {
+    "code": "0E0E",
+    "ru": "Чёрный мифос",
+    "hex": "#1B1B1E"
+   },
+   "int": {
+    "code": "II",
+    "ru": "Жемчужно-бежевый",
+    "hex": "#D7C8AE"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 65900000,
+   "totalPrice": 65900000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 10
+  },
+  {
+   "model": "A5",
+   "trim": "A5 40 TFSI S-line",
+   "year": 2026,
+   "ext": {
+    "code": "0E0E",
+    "ru": "Чёрный мифос",
+    "hex": "#1B1B1E"
+   },
+   "int": {
+    "code": "FW",
+    "ru": "Чёрный",
+    "hex": "#17171B"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 65900000,
+   "totalPrice": 65900000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 11
+  },
+  {
+   "model": "A5",
+   "trim": "A5 40 TFSI S-line",
+   "year": 2026,
+   "ext": {
+    "code": "2Y2Y",
+    "ru": "Ледниковый белый",
+    "hex": "#E9EBEB"
+   },
+   "int": {
+    "code": "IP",
+    "ru": "Коричневый (мускатный орех)",
+    "hex": "#6D4A33"
+   },
+   "optionRaw": "IP(410,000)",
+   "options": [
+    {
+     "key": "IP",
+     "ru": "Пакет коричневых сидений Nutmeg Brown"
+    }
+   ],
+   "optionPrice": 410000,
+   "basePrice": 65900000,
+   "totalPrice": 66310000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 12
+  },
+  {
+   "model": "A5",
+   "trim": "A5 40 TFSI S-line",
+   "year": 2026,
+   "ext": {
+    "code": "H3H3",
+    "ru": "Синий Горизонт",
+    "hex": "#687A88"
+   },
+   "int": {
+    "code": "IP",
+    "ru": "Коричневый (мускатный орех)",
+    "hex": "#6D4A33"
+   },
+   "optionRaw": "IP(410,000)",
+   "options": [
+    {
+     "key": "IP",
+     "ru": "Пакет коричневых сидений Nutmeg Brown"
+    }
+   ],
+   "optionPrice": 410000,
+   "basePrice": 65900000,
+   "totalPrice": 66310000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 13
+  },
+  {
+   "model": "A5",
+   "trim": "A5 40 TFSI S-line",
+   "year": 2026,
+   "ext": {
+    "code": "0E0E",
+    "ru": "Чёрный мифос",
+    "hex": "#1B1B1E"
+   },
+   "int": {
+    "code": "IP",
+    "ru": "Коричневый (мускатный орех)",
+    "hex": "#6D4A33"
+   },
+   "optionRaw": "IP(410,000)",
+   "options": [
+    {
+     "key": "IP",
+     "ru": "Пакет коричневых сидений Nutmeg Brown"
+    }
+   ],
+   "optionPrice": 410000,
+   "basePrice": 65900000,
+   "totalPrice": 66310000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 14
+  },
+  {
+   "model": "A5",
+   "trim": "A5 40 TFSI S-line",
+   "year": 2026,
+   "ext": {
+    "code": "0E0E",
+    "ru": "Чёрный мифос",
+    "hex": "#1B1B1E"
+   },
+   "int": {
+    "code": "FW",
+    "ru": "Чёрный",
+    "hex": "#17171B"
+   },
+   "optionRaw": "DISPLAY(1,230,000)",
+   "options": [
+    {
+     "key": "DISPLAY",
+     "ru": "Экран для пассажира 10.9″"
+    }
+   ],
+   "optionPrice": 1230000,
+   "basePrice": 65900000,
+   "totalPrice": 67130000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 15
+  },
+  {
+   "model": "A5",
+   "trim": "A5 40 TFSI S-line",
+   "year": 2026,
+   "ext": {
+    "code": "6Y6Y",
+    "ru": "Серый Дайтона",
+    "hex": "#6D7175"
+   },
+   "int": {
+    "code": "II",
+    "ru": "Жемчужно-бежевый",
+    "hex": "#D7C8AE"
+   },
+   "optionRaw": "DISPLAY(1,260,000)",
+   "options": [
+    {
+     "key": "DISPLAY",
+     "ru": "Экран для пассажира 10.9″"
+    }
+   ],
+   "optionPrice": 1260000,
+   "basePrice": 65900000,
+   "totalPrice": 67160000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 16
+  },
+  {
+   "model": "A5",
+   "trim": "A5 40 TFSI S-line",
+   "year": 2026,
+   "ext": {
+    "code": "6Y6Y",
+    "ru": "Серый Дайтона",
+    "hex": "#6D7175"
+   },
+   "int": {
+    "code": "FW",
+    "ru": "Чёрный",
+    "hex": "#17171B"
+   },
+   "optionRaw": "DISPLAY(1,260,000)",
+   "options": [
+    {
+     "key": "DISPLAY",
+     "ru": "Экран для пассажира 10.9″"
+    }
+   ],
+   "optionPrice": 1260000,
+   "basePrice": 65900000,
+   "totalPrice": 67160000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 17
+  },
+  {
+   "model": "A5",
+   "trim": "A5 40 TFSI S-line",
+   "year": 2026,
+   "ext": {
+    "code": "0E0E",
+    "ru": "Чёрный мифос",
+    "hex": "#1B1B1E"
+   },
+   "int": {
+    "code": "FW",
+    "ru": "Чёрный",
+    "hex": "#17171B"
+   },
+   "optionRaw": "DISPLAY(1,260,000)",
+   "options": [
+    {
+     "key": "DISPLAY",
+     "ru": "Экран для пассажира 10.9″"
+    }
+   ],
+   "optionPrice": 1260000,
+   "basePrice": 65900000,
+   "totalPrice": 67160000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 18
+  },
+  {
+   "model": "A5",
+   "trim": "A5 40 TFSI S-line",
+   "year": 2026,
+   "ext": {
+    "code": "0E0E",
+    "ru": "Чёрный мифос",
+    "hex": "#1B1B1E"
+   },
+   "int": {
+    "code": "IP",
+    "ru": "Коричневый (мускатный орех)",
+    "hex": "#6D4A33"
+   },
+   "optionRaw": "DISPLAY+IP(1,630,000)",
+   "options": [
+    {
+     "key": "DISPLAY",
+     "ru": "Экран для пассажира 10.9″"
+    },
+    {
+     "key": "IP",
+     "ru": "Пакет коричневых сидений Nutmeg Brown"
+    }
+   ],
+   "optionPrice": 1630000,
+   "basePrice": 65900000,
+   "totalPrice": 67530000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 19
+  },
+  {
+   "model": "A5",
+   "trim": "A5 40 TFSI S-line",
+   "year": 2026,
+   "ext": {
+    "code": "2Y2Y",
+    "ru": "Ледниковый белый",
+    "hex": "#E9EBEB"
+   },
+   "int": {
+    "code": "IP",
+    "ru": "Коричневый (мускатный орех)",
+    "hex": "#6D4A33"
+   },
+   "optionRaw": "DISPLAY+IP(1,670,000)",
+   "options": [
+    {
+     "key": "DISPLAY",
+     "ru": "Экран для пассажира 10.9″"
+    },
+    {
+     "key": "IP",
+     "ru": "Пакет коричневых сидений Nutmeg Brown"
+    }
+   ],
+   "optionPrice": 1670000,
+   "basePrice": 65900000,
+   "totalPrice": 67570000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 20
+  },
+  {
+   "model": "A5",
+   "trim": "A5 40 TFSI S-line",
+   "year": 2026,
+   "ext": {
+    "code": "6Y6Y",
+    "ru": "Серый Дайтона",
+    "hex": "#6D7175"
+   },
+   "int": {
+    "code": "IP",
+    "ru": "Коричневый (мускатный орех)",
+    "hex": "#6D4A33"
+   },
+   "optionRaw": "DISPLAY+IP(1,670,000)",
+   "options": [
+    {
+     "key": "DISPLAY",
+     "ru": "Экран для пассажира 10.9″"
+    },
+    {
+     "key": "IP",
+     "ru": "Пакет коричневых сидений Nutmeg Brown"
+    }
+   ],
+   "optionPrice": 1670000,
+   "basePrice": 65900000,
+   "totalPrice": 67570000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 21
+  },
+  {
+   "model": "A5",
+   "trim": "A5 45 TFSI qu S-line",
+   "year": 2026,
+   "ext": {
+    "code": "2Y2Y",
+    "ru": "Ледниковый белый",
+    "hex": "#E9EBEB"
+   },
+   "int": {
+    "code": "FW",
+    "ru": "Чёрный",
+    "hex": "#17171B"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 70900000,
+   "totalPrice": 70900000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 22
+  },
+  {
+   "model": "A6",
+   "trim": "A6 40 TDI qu S-line",
+   "year": 2026,
+   "ext": {
+    "code": "5UA2",
+    "ru": "Синий Фирмамент",
+    "hex": "#4B5D8D"
+   },
+   "int": {
+    "code": "GX",
+    "ru": "Чёрный (S line)",
+    "hex": "#17171B"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 83200000,
+   "totalPrice": 83200000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 23
+  },
+  {
+   "model": "A6",
+   "trim": "A6 40 TDI qu S-line",
+   "year": 2026,
+   "ext": {
+    "code": "2YA2",
+    "ru": "Ледниковый белый",
+    "hex": "#E9EBEB"
+   },
+   "int": {
+    "code": "GX",
+    "ru": "Чёрный (S line)",
+    "hex": "#17171B"
+   },
+   "optionRaw": "DISPLAY(1,480,000)",
+   "options": [
+    {
+     "key": "DISPLAY",
+     "ru": "Экран для пассажира 10.9″"
+    }
+   ],
+   "optionPrice": 1480000,
+   "basePrice": 83200000,
+   "totalPrice": 84680000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 24
+  },
+  {
+   "model": "A6",
+   "trim": "A6 40 TFSI Advanced",
+   "year": 2026,
+   "ext": {
+    "code": "2YA2",
+    "ru": "Ледниковый белый",
+    "hex": "#E9EBEB"
+   },
+   "int": {
+    "code": "II",
+    "ru": "Жемчужно-бежевый",
+    "hex": "#D7C8AE"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 68800000,
+   "totalPrice": 68800000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 25
+  },
+  {
+   "model": "A6",
+   "trim": "A6 40 TFSI Advanced",
+   "year": 2026,
+   "ext": {
+    "code": "2YA2",
+    "ru": "Ледниковый белый",
+    "hex": "#E9EBEB"
+   },
+   "int": {
+    "code": "FW",
+    "ru": "Чёрный",
+    "hex": "#17171B"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 68800000,
+   "totalPrice": 68800000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 26
+  },
+  {
+   "model": "A6",
+   "trim": "A6 40 TFSI Advanced",
+   "year": 2026,
+   "ext": {
+    "code": "Z7A2",
+    "ru": "Серый Хронос",
+    "hex": "#83868A"
+   },
+   "int": {
+    "code": "FW",
+    "ru": "Чёрный",
+    "hex": "#17171B"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 68800000,
+   "totalPrice": 68800000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 27
+  },
+  {
+   "model": "A6",
+   "trim": "A6 40 TFSI Advanced",
+   "year": 2026,
+   "ext": {
+    "code": "5UA2",
+    "ru": "Синий Фирмамент",
+    "hex": "#4B5D8D"
+   },
+   "int": {
+    "code": "FW",
+    "ru": "Чёрный",
+    "hex": "#17171B"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 68800000,
+   "totalPrice": 68800000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 28
+  },
+  {
+   "model": "A6",
+   "trim": "A6 40 TFSI Advanced",
+   "year": 2026,
+   "ext": {
+    "code": "0E0E",
+    "ru": "Чёрный мифос",
+    "hex": "#1B1B1E"
+   },
+   "int": {
+    "code": "II",
+    "ru": "Жемчужно-бежевый",
+    "hex": "#D7C8AE"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 68800000,
+   "totalPrice": 68800000,
+   "priceVerified": true,
+   "qty": 2,
+   "id": 29
+  },
+  {
+   "model": "A6",
+   "trim": "A6 40 TFSI Advanced",
+   "year": 2026,
+   "ext": {
+    "code": "0E0E",
+    "ru": "Чёрный мифос",
+    "hex": "#1B1B1E"
+   },
+   "int": {
+    "code": "FW",
+    "ru": "Чёрный",
+    "hex": "#17171B"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 68800000,
+   "totalPrice": 68800000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 30
+  },
+  {
+   "model": "A6",
+   "trim": "A6 40 TFSI Advanced",
+   "year": 2026,
+   "ext": {
+    "code": "Z7A2",
+    "ru": "Серый Хронос",
+    "hex": "#83868A"
+   },
+   "int": {
+    "code": "IP",
+    "ru": "Коричневый (мускатный орех)",
+    "hex": "#6D4A33"
+   },
+   "optionRaw": "IP(530,000)",
+   "options": [
+    {
+     "key": "IP",
+     "ru": "Пакет коричневых сидений Nutmeg Brown"
+    }
+   ],
+   "optionPrice": 530000,
+   "basePrice": 68800000,
+   "totalPrice": 69330000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 31
+  },
+  {
+   "model": "A6",
+   "trim": "A6 40 TFSI Advanced",
+   "year": 2026,
+   "ext": {
+    "code": "0E0E",
+    "ru": "Чёрный мифос",
+    "hex": "#1B1B1E"
+   },
+   "int": {
+    "code": "IP",
+    "ru": "Коричневый (мускатный орех)",
+    "hex": "#6D4A33"
+   },
+   "optionRaw": "IP(530,000)",
+   "options": [
+    {
+     "key": "IP",
+     "ru": "Пакет коричневых сидений Nutmeg Brown"
+    }
+   ],
+   "optionPrice": 530000,
+   "basePrice": 68800000,
+   "totalPrice": 69330000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 32
+  },
+  {
+   "model": "A6",
+   "trim": "A6 40 TFSI Advanced",
+   "year": 2026,
+   "ext": {
+    "code": "2YA2",
+    "ru": "Ледниковый белый",
+    "hex": "#E9EBEB"
+   },
+   "int": {
+    "code": "II",
+    "ru": "Жемчужно-бежевый",
+    "hex": "#D7C8AE"
+   },
+   "optionRaw": "DISPLAY(1,480,000)",
+   "options": [
+    {
+     "key": "DISPLAY",
+     "ru": "Экран для пассажира 10.9″"
+    }
+   ],
+   "optionPrice": 1480000,
+   "basePrice": 68800000,
+   "totalPrice": 70280000,
+   "priceVerified": true,
+   "qty": 2,
+   "id": 33
+  },
+  {
+   "model": "A6",
+   "trim": "A6 40 TFSI Advanced",
+   "year": 2026,
+   "ext": {
+    "code": "Z7A2",
+    "ru": "Серый Хронос",
+    "hex": "#83868A"
+   },
+   "int": {
+    "code": "II",
+    "ru": "Жемчужно-бежевый",
+    "hex": "#D7C8AE"
+   },
+   "optionRaw": "DISPLAY(1,480,000)",
+   "options": [
+    {
+     "key": "DISPLAY",
+     "ru": "Экран для пассажира 10.9″"
+    }
+   ],
+   "optionPrice": 1480000,
+   "basePrice": 68800000,
+   "totalPrice": 70280000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 34
+  },
+  {
+   "model": "A6",
+   "trim": "A6 40 TFSI Advanced",
+   "year": 2026,
+   "ext": {
+    "code": "Z7A2",
+    "ru": "Серый Хронос",
+    "hex": "#83868A"
+   },
+   "int": {
+    "code": "FW",
+    "ru": "Чёрный",
+    "hex": "#17171B"
+   },
+   "optionRaw": "DISPLAY(1,480,000)",
+   "options": [
+    {
+     "key": "DISPLAY",
+     "ru": "Экран для пассажира 10.9″"
+    }
+   ],
+   "optionPrice": 1480000,
+   "basePrice": 68800000,
+   "totalPrice": 70280000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 35
+  },
+  {
+   "model": "A6",
+   "trim": "A6 40 TFSI Advanced",
+   "year": 2026,
+   "ext": {
+    "code": "5UA2",
+    "ru": "Синий Фирмамент",
+    "hex": "#4B5D8D"
+   },
+   "int": {
+    "code": "II",
+    "ru": "Жемчужно-бежевый",
+    "hex": "#D7C8AE"
+   },
+   "optionRaw": "DISPLAY(1,480,000)",
+   "options": [
+    {
+     "key": "DISPLAY",
+     "ru": "Экран для пассажира 10.9″"
+    }
+   ],
+   "optionPrice": 1480000,
+   "basePrice": 68800000,
+   "totalPrice": 70280000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 36
+  },
+  {
+   "model": "A6",
+   "trim": "A6 40 TFSI Advanced",
+   "year": 2026,
+   "ext": {
+    "code": "5UA2",
+    "ru": "Синий Фирмамент",
+    "hex": "#4B5D8D"
+   },
+   "int": {
+    "code": "FW",
+    "ru": "Чёрный",
+    "hex": "#17171B"
+   },
+   "optionRaw": "DISPLAY(1,480,000)",
+   "options": [
+    {
+     "key": "DISPLAY",
+     "ru": "Экран для пассажира 10.9″"
+    }
+   ],
+   "optionPrice": 1480000,
+   "basePrice": 68800000,
+   "totalPrice": 70280000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 37
+  },
+  {
+   "model": "A6",
+   "trim": "A6 40 TFSI Advanced",
+   "year": 2026,
+   "ext": {
+    "code": "2YA2",
+    "ru": "Ледниковый белый",
+    "hex": "#E9EBEB"
+   },
+   "int": {
+    "code": "IP",
+    "ru": "Коричневый (мускатный орех)",
+    "hex": "#6D4A33"
+   },
+   "optionRaw": "DISPLAY+IP(1,970,000)",
+   "options": [
+    {
+     "key": "DISPLAY",
+     "ru": "Экран для пассажира 10.9″"
+    },
+    {
+     "key": "IP",
+     "ru": "Пакет коричневых сидений Nutmeg Brown"
+    }
+   ],
+   "optionPrice": 1970000,
+   "basePrice": 68800000,
+   "totalPrice": 70770000,
+   "priceVerified": true,
+   "qty": 2,
+   "id": 38
+  },
+  {
+   "model": "A6",
+   "trim": "A6 40 TFSI Advanced",
+   "year": 2026,
+   "ext": {
+    "code": "Z7A2",
+    "ru": "Серый Хронос",
+    "hex": "#83868A"
+   },
+   "int": {
+    "code": "IP",
+    "ru": "Коричневый (мускатный орех)",
+    "hex": "#6D4A33"
+   },
+   "optionRaw": "DISPLAY+IP(2,010,000)",
+   "options": [
+    {
+     "key": "DISPLAY",
+     "ru": "Экран для пассажира 10.9″"
+    },
+    {
+     "key": "IP",
+     "ru": "Пакет коричневых сидений Nutmeg Brown"
+    }
+   ],
+   "optionPrice": 2010000,
+   "basePrice": 68800000,
+   "totalPrice": 70810000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 39
+  },
+  {
+   "model": "A6",
+   "trim": "A6 40 TFSI Advanced",
+   "year": 2026,
+   "ext": {
+    "code": "0E0E",
+    "ru": "Чёрный мифос",
+    "hex": "#1B1B1E"
+   },
+   "int": {
+    "code": "IP",
+    "ru": "Коричневый (мускатный орех)",
+    "hex": "#6D4A33"
+   },
+   "optionRaw": "DISPLAY+IP(2,010,000)",
+   "options": [
+    {
+     "key": "DISPLAY",
+     "ru": "Экран для пассажира 10.9″"
+    },
+    {
+     "key": "IP",
+     "ru": "Пакет коричневых сидений Nutmeg Brown"
+    }
+   ],
+   "optionPrice": 2010000,
+   "basePrice": 68800000,
+   "totalPrice": 70810000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 40
+  },
+  {
+   "model": "A6",
+   "trim": "A6 40 TFSI Comfort",
+   "year": 2026,
+   "ext": {
+    "code": "2YA2",
+    "ru": "Ледниковый белый",
+    "hex": "#E9EBEB"
+   },
+   "int": {
+    "code": "FW",
+    "ru": "Чёрный",
+    "hex": "#17171B"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 66300000,
+   "totalPrice": 66300000,
+   "priceVerified": true,
+   "qty": 2,
+   "id": 41
+  },
+  {
+   "model": "A6",
+   "trim": "A6 40 TFSI Comfort",
+   "year": 2026,
+   "ext": {
+    "code": "0E0E",
+    "ru": "Чёрный мифос",
+    "hex": "#1B1B1E"
+   },
+   "int": {
+    "code": "FW",
+    "ru": "Чёрный",
+    "hex": "#17171B"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 66300000,
+   "totalPrice": 66300000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 42
+  },
+  {
+   "model": "A6",
+   "trim": "A6 40 TFSI S-line",
+   "year": 2026,
+   "ext": {
+    "code": "2YA2",
+    "ru": "Ледниковый белый",
+    "hex": "#E9EBEB"
+   },
+   "int": {
+    "code": "GX",
+    "ru": "Чёрный (S line)",
+    "hex": "#17171B"
+   },
+   "optionRaw": "DISPLAY(1,450,000)",
+   "options": [
+    {
+     "key": "DISPLAY",
+     "ru": "Экран для пассажира 10.9″"
+    }
+   ],
+   "optionPrice": 1450000,
+   "basePrice": 73300000,
+   "totalPrice": 74750000,
+   "priceVerified": true,
+   "qty": 30,
+   "id": 43
+  },
+  {
+   "model": "A6",
+   "trim": "A6 40 TFSI S-line",
+   "year": 2026,
+   "ext": {
+    "code": "6YA2",
+    "ru": "Серый Дайтона",
+    "hex": "#6D7175"
+   },
+   "int": {
+    "code": "GX",
+    "ru": "Чёрный (S line)",
+    "hex": "#17171B"
+   },
+   "optionRaw": "DISPLAY(1,480,000)",
+   "options": [
+    {
+     "key": "DISPLAY",
+     "ru": "Экран для пассажира 10.9″"
+    }
+   ],
+   "optionPrice": 1480000,
+   "basePrice": 73300000,
+   "totalPrice": 74780000,
+   "priceVerified": true,
+   "qty": 2,
+   "id": 44
+  },
+  {
+   "model": "A6",
+   "trim": "A6 40 TFSI S-line",
+   "year": 2026,
+   "ext": {
+    "code": "5UA2",
+    "ru": "Синий Фирмамент",
+    "hex": "#4B5D8D"
+   },
+   "int": {
+    "code": "GX",
+    "ru": "Чёрный (S line)",
+    "hex": "#17171B"
+   },
+   "optionRaw": "DISPLAY(1,480,000)",
+   "options": [
+    {
+     "key": "DISPLAY",
+     "ru": "Экран для пассажира 10.9″"
+    }
+   ],
+   "optionPrice": 1480000,
+   "basePrice": 73300000,
+   "totalPrice": 74780000,
+   "priceVerified": true,
+   "qty": 3,
+   "id": 45
+  },
+  {
+   "model": "A6",
+   "trim": "A6 40 TFSI S-line",
+   "year": 2026,
+   "ext": {
+    "code": "0E0E",
+    "ru": "Чёрный мифос",
+    "hex": "#1B1B1E"
+   },
+   "int": {
+    "code": "GX",
+    "ru": "Чёрный (S line)",
+    "hex": "#17171B"
+   },
+   "optionRaw": "DISPLAY(1,480,000)",
+   "options": [
+    {
+     "key": "DISPLAY",
+     "ru": "Экран для пассажира 10.9″"
+    }
+   ],
+   "optionPrice": 1480000,
+   "basePrice": 73300000,
+   "totalPrice": 74780000,
+   "priceVerified": true,
+   "qty": 5,
+   "id": 46
+  },
+  {
+   "model": "A6",
+   "trim": "A6 45 TFSI qu S-line",
+   "year": 2026,
+   "ext": {
+    "code": "S8A2",
+    "ru": "Зелёный Миднайт",
+    "hex": "#23382F"
+   },
+   "int": {
+    "code": "GX",
+    "ru": "Чёрный (S line)",
+    "hex": "#17171B"
+   },
+   "optionRaw": "DISPLAY(1,450,000)",
+   "options": [
+    {
+     "key": "DISPLAY",
+     "ru": "Экран для пассажира 10.9″"
+    }
+   ],
+   "optionPrice": 1450000,
+   "basePrice": 86900000,
+   "totalPrice": 88350000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 47
+  },
+  {
+   "model": "A6",
+   "trim": "A6 45 TFSI qu S-line",
+   "year": 2026,
+   "ext": {
+    "code": "2YA2",
+    "ru": "Ледниковый белый",
+    "hex": "#E9EBEB"
+   },
+   "int": {
+    "code": "GX",
+    "ru": "Чёрный (S line)",
+    "hex": "#17171B"
+   },
+   "optionRaw": "DISPLAY(1,450,000)",
+   "options": [
+    {
+     "key": "DISPLAY",
+     "ru": "Экран для пассажира 10.9″"
+    }
+   ],
+   "optionPrice": 1450000,
+   "basePrice": 86900000,
+   "totalPrice": 88350000,
+   "priceVerified": true,
+   "qty": 42,
+   "id": 48
+  },
+  {
+   "model": "A6",
+   "trim": "A6 45 TFSI qu S-line",
+   "year": 2026,
+   "ext": {
+    "code": "6YA2",
+    "ru": "Серый Дайтона",
+    "hex": "#6D7175"
+   },
+   "int": {
+    "code": "GX",
+    "ru": "Чёрный (S line)",
+    "hex": "#17171B"
+   },
+   "optionRaw": "DISPLAY(1,450,000)",
+   "options": [
+    {
+     "key": "DISPLAY",
+     "ru": "Экран для пассажира 10.9″"
+    }
+   ],
+   "optionPrice": 1450000,
+   "basePrice": 86900000,
+   "totalPrice": 88350000,
+   "priceVerified": true,
+   "qty": 14,
+   "id": 49
+  },
+  {
+   "model": "A6",
+   "trim": "A6 45 TFSI qu S-line",
+   "year": 2026,
+   "ext": {
+    "code": "0E0E",
+    "ru": "Чёрный мифос",
+    "hex": "#1B1B1E"
+   },
+   "int": {
+    "code": "GX",
+    "ru": "Чёрный (S line)",
+    "hex": "#17171B"
+   },
+   "optionRaw": "DISPLAY(1,450,000)",
+   "options": [
+    {
+     "key": "DISPLAY",
+     "ru": "Экран для пассажира 10.9″"
+    }
+   ],
+   "optionPrice": 1450000,
+   "basePrice": 86900000,
+   "totalPrice": 88350000,
+   "priceVerified": true,
+   "qty": 9,
+   "id": 50
+  },
+  {
+   "model": "A6",
+   "trim": "A6 45 TFSI qu S-line",
+   "year": 2026,
+   "ext": {
+    "code": "2YA2",
+    "ru": "Ледниковый белый",
+    "hex": "#E9EBEB"
+   },
+   "int": {
+    "code": "GX",
+    "ru": "Чёрный (S line)",
+    "hex": "#17171B"
+   },
+   "optionRaw": "21WHEEL(2,460,000)",
+   "options": [
+    {
+     "key": "21WHEEL",
+     "ru": "21-дюймовые диски Audi Sport"
+    }
+   ],
+   "optionPrice": 2460000,
+   "basePrice": 86900000,
+   "totalPrice": 89360000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 51
+  },
+  {
+   "model": "A6",
+   "trim": "A6 45 TFSI qu S-line",
+   "year": 2026,
+   "ext": {
+    "code": "S5A2",
+    "ru": "Красный Гренадин",
+    "hex": "#8E1B2A"
+   },
+   "int": {
+    "code": "GX",
+    "ru": "Чёрный (S line)",
+    "hex": "#17171B"
+   },
+   "optionRaw": "BLACK EDITION(8,000,000)",
+   "options": [
+    {
+     "key": "BLACK EDITION",
+     "ru": "Пакет Black Edition"
+    }
+   ],
+   "optionPrice": 8000000,
+   "basePrice": 86900000,
+   "totalPrice": 94900000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 52
+  },
+  {
+   "model": "A6",
+   "trim": "A6 45 TFSI qu S-line",
+   "year": 2026,
+   "ext": {
+    "code": "2YA2",
+    "ru": "Ледниковый белый",
+    "hex": "#E9EBEB"
+   },
+   "int": {
+    "code": "GX",
+    "ru": "Чёрный (S line)",
+    "hex": "#17171B"
+   },
+   "optionRaw": "BLACK EDITION(8,000,000)",
+   "options": [
+    {
+     "key": "BLACK EDITION",
+     "ru": "Пакет Black Edition"
+    }
+   ],
+   "optionPrice": 8000000,
+   "basePrice": 86900000,
+   "totalPrice": 94900000,
+   "priceVerified": true,
+   "qty": 2,
+   "id": 53
+  },
+  {
+   "model": "A6",
+   "trim": "A6 45 TFSI qu S-line",
+   "year": 2026,
+   "ext": {
+    "code": "6YA2",
+    "ru": "Серый Дайтона",
+    "hex": "#6D7175"
+   },
+   "int": {
+    "code": "GX",
+    "ru": "Чёрный (S line)",
+    "hex": "#17171B"
+   },
+   "optionRaw": "BLACK EDITION(8,000,000)",
+   "options": [
+    {
+     "key": "BLACK EDITION",
+     "ru": "Пакет Black Edition"
+    }
+   ],
+   "optionPrice": 8000000,
+   "basePrice": 86900000,
+   "totalPrice": 94900000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 54
+  },
+  {
+   "model": "A6",
+   "trim": "A6 45 TFSI qu S-line",
+   "year": 2026,
+   "ext": {
+    "code": "5UA2",
+    "ru": "Синий Фирмамент",
+    "hex": "#4B5D8D"
+   },
+   "int": {
+    "code": "GX",
+    "ru": "Чёрный (S line)",
+    "hex": "#17171B"
+   },
+   "optionRaw": "BLACK EDITION(8,000,000)",
+   "options": [
+    {
+     "key": "BLACK EDITION",
+     "ru": "Пакет Black Edition"
+    }
+   ],
+   "optionPrice": 8000000,
+   "basePrice": 86900000,
+   "totalPrice": 94900000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 55
+  },
+  {
+   "model": "A6",
+   "trim": "A6 45 TFSI qu S-line",
+   "year": 2026,
+   "ext": {
+    "code": "0E0E",
+    "ru": "Чёрный мифос",
+    "hex": "#1B1B1E"
+   },
+   "int": {
+    "code": "GX",
+    "ru": "Чёрный (S line)",
+    "hex": "#17171B"
+   },
+   "optionRaw": "BLACK EDITION(8,000,000)",
+   "options": [
+    {
+     "key": "BLACK EDITION",
+     "ru": "Пакет Black Edition"
+    }
+   ],
+   "optionPrice": 8000000,
+   "basePrice": 86900000,
+   "totalPrice": 94900000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 56
+  },
+  {
+   "model": "A6",
+   "trim": "A6 55 TFSI qu S-line",
+   "year": 2026,
+   "ext": {
+    "code": "S8A2",
+    "ru": "Зелёный Миднайт",
+    "hex": "#23382F"
+   },
+   "int": {
+    "code": "GX",
+    "ru": "Чёрный (S line)",
+    "hex": "#17171B"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 98900000,
+   "totalPrice": 98900000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 57
+  },
+  {
+   "model": "A6",
+   "trim": "A6 55 TFSI qu S-line",
+   "year": 2026,
+   "ext": {
+    "code": "2YA2",
+    "ru": "Ледниковый белый",
+    "hex": "#E9EBEB"
+   },
+   "int": {
+    "code": "GX",
+    "ru": "Чёрный (S line)",
+    "hex": "#17171B"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 98900000,
+   "totalPrice": 98900000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 58
+  },
+  {
+   "model": "A6",
+   "trim": "A6 55 TFSI qu S-line",
+   "year": 2026,
+   "ext": {
+    "code": "0E0E",
+    "ru": "Чёрный мифос",
+    "hex": "#1B1B1E"
+   },
+   "int": {
+    "code": "GX",
+    "ru": "Чёрный (S line)",
+    "hex": "#17171B"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 98900000,
+   "totalPrice": 98900000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 59
+  },
+  {
+   "model": "A6 e-tron",
+   "trim": "A6 e-tron performance S-line+",
+   "year": 2026,
+   "ext": {
+    "code": "2Y2Y",
+    "ru": "Ледниковый белый",
+    "hex": "#E9EBEB"
+   },
+   "int": {
+    "code": "GX",
+    "ru": "Чёрный (S line)",
+    "hex": "#17171B"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 113900000,
+   "totalPrice": 113900000,
+   "priceVerified": true,
+   "qty": 2,
+   "id": 60
+  },
+  {
+   "model": "A6 e-tron",
+   "trim": "A6 e-tron performance S-line+",
+   "year": 2026,
+   "ext": {
+    "code": "6Y6Y",
+    "ru": "Серый Дайтона",
+    "hex": "#6D7175"
+   },
+   "int": {
+    "code": "GX",
+    "ru": "Чёрный (S line)",
+    "hex": "#17171B"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 113900000,
+   "totalPrice": 113900000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 61
+  },
+  {
+   "model": "A8",
+   "trim": "A8 55 TFSI LWB qu Premium",
+   "year": 2026,
+   "ext": {
+    "code": "0E0E",
+    "ru": "Чёрный мифос",
+    "hex": "#1B1B1E"
+   },
+   "int": {
+    "code": "WQ",
+    "ru": "Коньячно-коричневый",
+    "hex": "#9A7054"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 168300000,
+   "totalPrice": 168300000,
+   "priceVerified": true,
+   "qty": 3,
+   "id": 62
+  },
+  {
+   "model": "A8",
+   "trim": "A8 55 TFSI LWB qu Premium",
+   "year": 2026,
+   "ext": {
+    "code": "0E0E",
+    "ru": "Чёрный мифос",
+    "hex": "#1B1B1E"
+   },
+   "int": {
+    "code": "WP",
+    "ru": "Чёрный",
+    "hex": "#17171B"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 168300000,
+   "totalPrice": 168300000,
+   "priceVerified": true,
+   "qty": 3,
+   "id": 63
+  },
+  {
+   "model": "Q3",
+   "trim": "Q3 Sportback TFSI qu 190kW S-line",
+   "year": 2026,
+   "ext": {
+    "code": "2Y2Y",
+    "ru": "Ледниковый белый",
+    "hex": "#E9EBEB"
+   },
+   "int": {
+    "code": "KO",
+    "ru": "Чёрный (S line)",
+    "hex": "#17171B"
+   },
+   "optionRaw": "42T(0)",
+   "options": [
+    {
+     "key": "42T",
+     "ru": "19-дюймовые диски Audi Sport 5-arm Dynamic"
+    }
+   ],
+   "optionPrice": 0,
+   "basePrice": 68900000,
+   "totalPrice": 68900000,
+   "priceVerified": true,
+   "qty": 4,
+   "id": 64
+  },
+  {
+   "model": "Q3",
+   "trim": "Q3 Sportback TFSI qu 190kW S-line",
+   "year": 2026,
+   "ext": {
+    "code": "2Y2Y",
+    "ru": "Ледниковый белый",
+    "hex": "#E9EBEB"
+   },
+   "int": {
+    "code": "KO",
+    "ru": "Чёрный (S line)",
+    "hex": "#17171B"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 68900000,
+   "totalPrice": 68900000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 65
+  },
+  {
+   "model": "Q3",
+   "trim": "Q3 Sportback TFSI qu 190kW S-line",
+   "year": 2026,
+   "ext": {
+    "code": "6Y6Y",
+    "ru": "Серый Дайтона",
+    "hex": "#6D7175"
+   },
+   "int": {
+    "code": "KO",
+    "ru": "Чёрный (S line)",
+    "hex": "#17171B"
+   },
+   "optionRaw": "42T(0)",
+   "options": [
+    {
+     "key": "42T",
+     "ru": "19-дюймовые диски Audi Sport 5-arm Dynamic"
+    }
+   ],
+   "optionPrice": 0,
+   "basePrice": 68900000,
+   "totalPrice": 68900000,
+   "priceVerified": true,
+   "qty": 2,
+   "id": 66
+  },
+  {
+   "model": "Q3",
+   "trim": "Q3 Sportback TFSI qu 190kW S-line",
+   "year": 2026,
+   "ext": {
+    "code": "6Y6Y",
+    "ru": "Серый Дайтона",
+    "hex": "#6D7175"
+   },
+   "int": {
+    "code": "KO",
+    "ru": "Чёрный (S line)",
+    "hex": "#17171B"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 68900000,
+   "totalPrice": 68900000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 67
+  },
+  {
+   "model": "Q3",
+   "trim": "Q3 Sportback TFSI qu 190kW S-line",
+   "year": 2026,
+   "ext": {
+    "code": "U8U8",
+    "ru": "Синий Мальпело",
+    "hex": "#33506E"
+   },
+   "int": {
+    "code": "KO",
+    "ru": "Чёрный (S line)",
+    "hex": "#17171B"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 68900000,
+   "totalPrice": 68900000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 68
+  },
+  {
+   "model": "Q3",
+   "trim": "Q3 Sportback TFSI qu 190kW S-line",
+   "year": 2026,
+   "ext": {
+    "code": "2D2D",
+    "ru": "Синий Наварра",
+    "hex": "#2A4A7B"
+   },
+   "int": {
+    "code": "KO",
+    "ru": "Чёрный (S line)",
+    "hex": "#17171B"
+   },
+   "optionRaw": "42T(0)",
+   "options": [
+    {
+     "key": "42T",
+     "ru": "19-дюймовые диски Audi Sport 5-arm Dynamic"
+    }
+   ],
+   "optionPrice": 0,
+   "basePrice": 68900000,
+   "totalPrice": 68900000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 69
+  },
+  {
+   "model": "Q3",
+   "trim": "Q3 Sportback TFSI qu 190kW S-line",
+   "year": 2026,
+   "ext": {
+    "code": "0E0E",
+    "ru": "Чёрный мифос",
+    "hex": "#1B1B1E"
+   },
+   "int": {
+    "code": "KO",
+    "ru": "Чёрный (S line)",
+    "hex": "#17171B"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 68900000,
+   "totalPrice": 68900000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 70
+  },
+  {
+   "model": "Q3",
+   "trim": "Q3 Sportback TFSI qu 190kW S-line",
+   "year": 2026,
+   "ext": {
+    "code": "0E0E",
+    "ru": "Чёрный мифос",
+    "hex": "#1B1B1E"
+   },
+   "int": {
+    "code": "KO",
+    "ru": "Чёрный (S line)",
+    "hex": "#17171B"
+   },
+   "optionRaw": "42T(0)",
+   "options": [
+    {
+     "key": "42T",
+     "ru": "19-дюймовые диски Audi Sport 5-arm Dynamic"
+    }
+   ],
+   "optionPrice": 0,
+   "basePrice": 68900000,
+   "totalPrice": 68900000,
+   "priceVerified": true,
+   "qty": 2,
+   "id": 71
+  },
+  {
+   "model": "Q3",
+   "trim": "Q3 TFSI qu 190kW Advanced",
+   "year": 2026,
+   "ext": {
+    "code": "2Y2Y",
+    "ru": "Ледниковый белый",
+    "hex": "#E9EBEB"
+   },
+   "int": {
+    "code": "KT",
+    "ru": "Чёрный",
+    "hex": "#17171B"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 61900000,
+   "totalPrice": 61900000,
+   "priceVerified": true,
+   "qty": 5,
+   "id": 72
+  },
+  {
+   "model": "Q3",
+   "trim": "Q3 TFSI qu 190kW Advanced",
+   "year": 2026,
+   "ext": {
+    "code": "N7N7",
+    "ru": "Серый Тамбора",
+    "hex": "#7E7C77"
+   },
+   "int": {
+    "code": "KT",
+    "ru": "Чёрный",
+    "hex": "#17171B"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 61900000,
+   "totalPrice": 61900000,
+   "priceVerified": true,
+   "qty": 3,
+   "id": 73
+  },
+  {
+   "model": "Q3",
+   "trim": "Q3 TFSI qu 190kW Advanced",
+   "year": 2026,
+   "ext": {
+    "code": "0E0E",
+    "ru": "Чёрный мифос",
+    "hex": "#1B1B1E"
+   },
+   "int": {
+    "code": "KT",
+    "ru": "Чёрный",
+    "hex": "#17171B"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 61900000,
+   "totalPrice": 61900000,
+   "priceVerified": true,
+   "qty": 2,
+   "id": 74
+  },
+  {
+   "model": "Q3",
+   "trim": "Q3 TFSI qu 190kW Advanced",
+   "year": 2026,
+   "ext": {
+    "code": "2Y2Y",
+    "ru": "Ледниковый белый",
+    "hex": "#E9EBEB"
+   },
+   "int": {
+    "code": "JI",
+    "ru": "Коричневый",
+    "hex": "#4A3A30"
+   },
+   "optionRaw": "JI(380,000)",
+   "options": [
+    {
+     "key": "JI",
+     "ru": "Пакет коричневых сидений Brown"
+    }
+   ],
+   "optionPrice": 380000,
+   "basePrice": 61900000,
+   "totalPrice": 62280000,
+   "priceVerified": true,
+   "qty": 2,
+   "id": 75
+  },
+  {
+   "model": "Q3",
+   "trim": "Q3 TFSI qu 190kW Advanced",
+   "year": 2026,
+   "ext": {
+    "code": "N7N7",
+    "ru": "Серый Тамбора",
+    "hex": "#7E7C77"
+   },
+   "int": {
+    "code": "JI",
+    "ru": "Коричневый",
+    "hex": "#4A3A30"
+   },
+   "optionRaw": "JI(380,000)",
+   "options": [
+    {
+     "key": "JI",
+     "ru": "Пакет коричневых сидений Brown"
+    }
+   ],
+   "optionPrice": 380000,
+   "basePrice": 61900000,
+   "totalPrice": 62280000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 76
+  },
+  {
+   "model": "Q3",
+   "trim": "Q3 TFSI qu 190kW Advanced",
+   "year": 2026,
+   "ext": {
+    "code": "0E0E",
+    "ru": "Чёрный мифос",
+    "hex": "#1B1B1E"
+   },
+   "int": {
+    "code": "JI",
+    "ru": "Коричневый",
+    "hex": "#4A3A30"
+   },
+   "optionRaw": "JI(380,000)",
+   "options": [
+    {
+     "key": "JI",
+     "ru": "Пакет коричневых сидений Brown"
+    }
+   ],
+   "optionPrice": 380000,
+   "basePrice": 61900000,
+   "totalPrice": 62280000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 77
+  },
+  {
+   "model": "Q3",
+   "trim": "Q3 TFSI qu 190kW Advanced",
+   "year": 2026,
+   "ext": {
+    "code": "2Y2Y",
+    "ru": "Ледниковый белый",
+    "hex": "#E9EBEB"
+   },
+   "int": {
+    "code": "JI",
+    "ru": "Коричневый",
+    "hex": "#4A3A30"
+   },
+   "optionRaw": "JI(390,000)",
+   "options": [
+    {
+     "key": "JI",
+     "ru": "Пакет коричневых сидений Brown"
+    }
+   ],
+   "optionPrice": 390000,
+   "basePrice": 61900000,
+   "totalPrice": 62290000,
+   "priceVerified": true,
+   "qty": 3,
+   "id": 78
+  },
+  {
+   "model": "Q3",
+   "trim": "Q3 TFSI qu 190kW Advanced",
+   "year": 2026,
+   "ext": {
+    "code": "N7N7",
+    "ru": "Серый Тамбора",
+    "hex": "#7E7C77"
+   },
+   "int": {
+    "code": "JI",
+    "ru": "Коричневый",
+    "hex": "#4A3A30"
+   },
+   "optionRaw": "JI(390,000)",
+   "options": [
+    {
+     "key": "JI",
+     "ru": "Пакет коричневых сидений Brown"
+    }
+   ],
+   "optionPrice": 390000,
+   "basePrice": 61900000,
+   "totalPrice": 62290000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 79
+  },
+  {
+   "model": "Q3",
+   "trim": "Q3 TFSI qu 190kW Advanced",
+   "year": 2026,
+   "ext": {
+    "code": "2D2D",
+    "ru": "Синий Наварра",
+    "hex": "#2A4A7B"
+   },
+   "int": {
+    "code": "JI",
+    "ru": "Коричневый",
+    "hex": "#4A3A30"
+   },
+   "optionRaw": "JI(390,000)",
+   "options": [
+    {
+     "key": "JI",
+     "ru": "Пакет коричневых сидений Brown"
+    }
+   ],
+   "optionPrice": 390000,
+   "basePrice": 61900000,
+   "totalPrice": 62290000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 80
+  },
+  {
+   "model": "Q3",
+   "trim": "Q3 TFSI qu 190kW Advanced",
+   "year": 2026,
+   "ext": {
+    "code": "0E0E",
+    "ru": "Чёрный мифос",
+    "hex": "#1B1B1E"
+   },
+   "int": {
+    "code": "JI",
+    "ru": "Коричневый",
+    "hex": "#4A3A30"
+   },
+   "optionRaw": "JI(390,000)",
+   "options": [
+    {
+     "key": "JI",
+     "ru": "Пакет коричневых сидений Brown"
+    }
+   ],
+   "optionPrice": 390000,
+   "basePrice": 61900000,
+   "totalPrice": 62290000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 81
+  },
+  {
+   "model": "Q3",
+   "trim": "Q3 TFSI qu 190kW S-line",
+   "year": 2026,
+   "ext": {
+    "code": "2Y2Y",
+    "ru": "Ледниковый белый",
+    "hex": "#E9EBEB"
+   },
+   "int": {
+    "code": "KO",
+    "ru": "Чёрный (S line)",
+    "hex": "#17171B"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 64900000,
+   "totalPrice": 64900000,
+   "priceVerified": true,
+   "qty": 4,
+   "id": 82
+  },
+  {
+   "model": "Q3",
+   "trim": "Q3 TFSI qu 190kW S-line",
+   "year": 2026,
+   "ext": {
+    "code": "6Y6Y",
+    "ru": "Серый Дайтона",
+    "hex": "#6D7175"
+   },
+   "int": {
+    "code": "KO",
+    "ru": "Чёрный (S line)",
+    "hex": "#17171B"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 64900000,
+   "totalPrice": 64900000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 83
+  },
+  {
+   "model": "Q3",
+   "trim": "Q3 TFSI qu 190kW S-line",
+   "year": 2026,
+   "ext": {
+    "code": "U8U8",
+    "ru": "Синий Мальпело",
+    "hex": "#33506E"
+   },
+   "int": {
+    "code": "KO",
+    "ru": "Чёрный (S line)",
+    "hex": "#17171B"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 64900000,
+   "totalPrice": 64900000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 84
+  },
+  {
+   "model": "Q3",
+   "trim": "Q3 TFSI qu 190kW S-line",
+   "year": 2026,
+   "ext": {
+    "code": "0E0E",
+    "ru": "Чёрный мифос",
+    "hex": "#1B1B1E"
+   },
+   "int": {
+    "code": "KO",
+    "ru": "Чёрный (S line)",
+    "hex": "#17171B"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 64900000,
+   "totalPrice": 64900000,
+   "priceVerified": true,
+   "qty": 3,
+   "id": 85
+  },
+  {
+   "model": "Q3",
+   "trim": "Q3 TFSI qu 190kW S-line",
+   "year": 2026,
+   "ext": {
+    "code": "U8U8",
+    "ru": "Синий Мальпело",
+    "hex": "#33506E"
+   },
+   "int": {
+    "code": "KO",
+    "ru": "Чёрный (S line)",
+    "hex": "#17171B"
+   },
+   "optionRaw": "BLACK EDITION(980,000)",
+   "options": [
+    {
+     "key": "BLACK EDITION",
+     "ru": "Пакет Black Edition"
+    }
+   ],
+   "optionPrice": 980000,
+   "basePrice": 64900000,
+   "totalPrice": 65880000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 86
+  },
+  {
+   "model": "Q3",
+   "trim": "Q3 TFSI qu 190kW S-line",
+   "year": 2026,
+   "ext": {
+    "code": "2Y2Y",
+    "ru": "Ледниковый белый",
+    "hex": "#E9EBEB"
+   },
+   "int": {
+    "code": "KO",
+    "ru": "Чёрный (S line)",
+    "hex": "#17171B"
+   },
+   "optionRaw": "BLACK EDITION(1,000,000)",
+   "options": [
+    {
+     "key": "BLACK EDITION",
+     "ru": "Пакет Black Edition"
+    }
+   ],
+   "optionPrice": 1000000,
+   "basePrice": 64900000,
+   "totalPrice": 65900000,
+   "priceVerified": true,
+   "qty": 14,
+   "id": 87
+  },
+  {
+   "model": "Q3",
+   "trim": "Q3 TFSI qu 190kW S-line",
+   "year": 2026,
+   "ext": {
+    "code": "6Y6Y",
+    "ru": "Серый Дайтона",
+    "hex": "#6D7175"
+   },
+   "int": {
+    "code": "KO",
+    "ru": "Чёрный (S line)",
+    "hex": "#17171B"
+   },
+   "optionRaw": "BLACK EDITION(1,000,000)",
+   "options": [
+    {
+     "key": "BLACK EDITION",
+     "ru": "Пакет Black Edition"
+    }
+   ],
+   "optionPrice": 1000000,
+   "basePrice": 64900000,
+   "totalPrice": 65900000,
+   "priceVerified": true,
+   "qty": 5,
+   "id": 88
+  },
+  {
+   "model": "Q3",
+   "trim": "Q3 TFSI qu 190kW S-line",
+   "year": 2026,
+   "ext": {
+    "code": "1X1X",
+    "ru": "Серый Эрроу",
+    "hex": "#8B8D8C"
+   },
+   "int": {
+    "code": "KO",
+    "ru": "Чёрный (S line)",
+    "hex": "#17171B"
+   },
+   "optionRaw": "BLACK EDITION(1,000,000)",
+   "options": [
+    {
+     "key": "BLACK EDITION",
+     "ru": "Пакет Black Edition"
+    }
+   ],
+   "optionPrice": 1000000,
+   "basePrice": 64900000,
+   "totalPrice": 65900000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 89
+  },
+  {
+   "model": "Q3",
+   "trim": "Q3 TFSI qu 190kW S-line",
+   "year": 2026,
+   "ext": {
+    "code": "2D2D",
+    "ru": "Синий Наварра",
+    "hex": "#2A4A7B"
+   },
+   "int": {
+    "code": "KO",
+    "ru": "Чёрный (S line)",
+    "hex": "#17171B"
+   },
+   "optionRaw": "BLACK EDITION(1,000,000)",
+   "options": [
+    {
+     "key": "BLACK EDITION",
+     "ru": "Пакет Black Edition"
+    }
+   ],
+   "optionPrice": 1000000,
+   "basePrice": 64900000,
+   "totalPrice": 65900000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 90
+  },
+  {
+   "model": "Q3",
+   "trim": "Q3 TFSI qu 190kW S-line",
+   "year": 2026,
+   "ext": {
+    "code": "0E0E",
+    "ru": "Чёрный мифос",
+    "hex": "#1B1B1E"
+   },
+   "int": {
+    "code": "KO",
+    "ru": "Чёрный (S line)",
+    "hex": "#17171B"
+   },
+   "optionRaw": "BLACK EDITION(1,000,000)",
+   "options": [
+    {
+     "key": "BLACK EDITION",
+     "ru": "Пакет Black Edition"
+    }
+   ],
+   "optionPrice": 1000000,
+   "basePrice": 64900000,
+   "totalPrice": 65900000,
+   "priceVerified": true,
+   "qty": 4,
+   "id": 91
+  },
+  {
+   "model": "Q5",
+   "trim": "Q5 40 TFSI qu Advanced",
+   "year": 2026,
+   "ext": {
+    "code": "2D2D",
+    "ru": "Синий Наварра",
+    "hex": "#2A4A7B"
+   },
+   "int": {
+    "code": "FW",
+    "ru": "Чёрный",
+    "hex": "#17171B"
+   },
+   "optionRaw": "DISPLAY(1,360,000)",
+   "options": [
+    {
+     "key": "DISPLAY",
+     "ru": "Экран для пассажира 10.9″"
+    }
+   ],
+   "optionPrice": 1360000,
+   "basePrice": 69900000,
+   "totalPrice": 71260000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 92
+  },
+  {
+   "model": "Q5",
+   "trim": "Q5 40 TFSI qu Advanced",
+   "year": 2026,
+   "ext": {
+    "code": "0E0E",
+    "ru": "Чёрный мифос",
+    "hex": "#1B1B1E"
+   },
+   "int": {
+    "code": "FW",
+    "ru": "Чёрный",
+    "hex": "#17171B"
+   },
+   "optionRaw": "DISPLAY(1,360,000)",
+   "options": [
+    {
+     "key": "DISPLAY",
+     "ru": "Экран для пассажира 10.9″"
+    }
+   ],
+   "optionPrice": 1360000,
+   "basePrice": 69900000,
+   "totalPrice": 71260000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 93
+  },
+  {
+   "model": "Q5",
+   "trim": "Q5 40 TFSI qu Advanced",
+   "year": 2026,
+   "ext": {
+    "code": "2Y2Y",
+    "ru": "Ледниковый белый",
+    "hex": "#E9EBEB"
+   },
+   "int": {
+    "code": "II",
+    "ru": "Жемчужно-бежевый",
+    "hex": "#D7C8AE"
+   },
+   "optionRaw": "HEAD-UP(1,680,000)",
+   "options": [
+    {
+     "key": "HEAD-UP",
+     "ru": "Проекционный дисплей (HUD)"
+    }
+   ],
+   "optionPrice": 1680000,
+   "basePrice": 69900000,
+   "totalPrice": 71580000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 94
+  },
+  {
+   "model": "Q5",
+   "trim": "Q5 40 TFSI qu Advanced",
+   "year": 2026,
+   "ext": {
+    "code": "0E0E",
+    "ru": "Чёрный мифос",
+    "hex": "#1B1B1E"
+   },
+   "int": {
+    "code": "FW",
+    "ru": "Чёрный",
+    "hex": "#17171B"
+   },
+   "optionRaw": "HEAD-UP(1,680,000)",
+   "options": [
+    {
+     "key": "HEAD-UP",
+     "ru": "Проекционный дисплей (HUD)"
+    }
+   ],
+   "optionPrice": 1680000,
+   "basePrice": 69900000,
+   "totalPrice": 71580000,
+   "priceVerified": true,
+   "qty": 2,
+   "id": 95
+  },
+  {
+   "model": "Q5",
+   "trim": "Q5 40 TFSI qu Advanced",
+   "year": 2026,
+   "ext": {
+    "code": "0E0E",
+    "ru": "Чёрный мифос",
+    "hex": "#1B1B1E"
+   },
+   "int": {
+    "code": "OV",
+    "ru": "Тёмно-коричневый (Murillo)",
+    "hex": "#7A5238"
+   },
+   "optionRaw": "HEAD-UP+OV(2,080,000)",
+   "options": [
+    {
+     "key": "HEAD-UP",
+     "ru": "Проекционный дисплей (HUD)"
+    },
+    {
+     "key": "OV",
+     "ru": "Пакет коричневых сидений Murillo Brown"
+    }
+   ],
+   "optionPrice": 2080000,
+   "basePrice": 69900000,
+   "totalPrice": 71980000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 96
+  },
+  {
+   "model": "Q5",
+   "trim": "Q5 40 TFSI qu Advanced",
+   "year": 2026,
+   "ext": {
+    "code": "2Y2Y",
+    "ru": "Ледниковый белый",
+    "hex": "#E9EBEB"
+   },
+   "int": {
+    "code": "OV",
+    "ru": "Тёмно-коричневый (Murillo)",
+    "hex": "#7A5238"
+   },
+   "optionRaw": "HEAD-UP+OV(2,120,000)",
+   "options": [
+    {
+     "key": "HEAD-UP",
+     "ru": "Проекционный дисплей (HUD)"
+    },
+    {
+     "key": "OV",
+     "ru": "Пакет коричневых сидений Murillo Brown"
+    }
+   ],
+   "optionPrice": 2120000,
+   "basePrice": 69900000,
+   "totalPrice": 72020000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 97
+  },
+  {
+   "model": "Q5",
+   "trim": "Q5 40 TFSI qu S-line",
+   "year": 2026,
+   "ext": {
+    "code": "2Y2Y",
+    "ru": "Ледниковый белый",
+    "hex": "#E9EBEB"
+   },
+   "int": {
+    "code": "FW",
+    "ru": "Чёрный",
+    "hex": "#17171B"
+   },
+   "optionRaw": "DISPLAY+21\"WHEEL(2,730,000)",
+   "options": [
+    {
+     "key": "DISPLAY",
+     "ru": "Экран для пассажира 10.9″"
+    },
+    {
+     "key": "21\"WHEEL",
+     "ru": "21-дюймовые диски Audi Sport"
+    }
+   ],
+   "optionPrice": 2730000,
+   "basePrice": 77900000,
+   "totalPrice": 80630000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 98
+  },
+  {
+   "model": "Q5",
+   "trim": "Q5 40 TFSI qu S-line",
+   "year": 2026,
+   "ext": {
+    "code": "2Y2Y",
+    "ru": "Ледниковый белый",
+    "hex": "#E9EBEB"
+   },
+   "int": {
+    "code": "OV",
+    "ru": "Тёмно-коричневый (Murillo)",
+    "hex": "#7A5238"
+   },
+   "optionRaw": "DISPLAY+21\"WHEEL+OV(3,170,000)",
+   "options": [
+    {
+     "key": "DISPLAY",
+     "ru": "Экран для пассажира 10.9″"
+    },
+    {
+     "key": "21\"WHEEL",
+     "ru": "21-дюймовые диски Audi Sport"
+    },
+    {
+     "key": "OV",
+     "ru": "Пакет коричневых сидений Murillo Brown"
+    }
+   ],
+   "optionPrice": 3170000,
+   "basePrice": 77900000,
+   "totalPrice": 81070000,
+   "priceVerified": true,
+   "qty": 2,
+   "id": 99
+  },
+  {
+   "model": "Q5",
+   "trim": "Q5 40 TFSI qu S-line",
+   "year": 2026,
+   "ext": {
+    "code": "0E0E",
+    "ru": "Чёрный мифос",
+    "hex": "#1B1B1E"
+   },
+   "int": {
+    "code": "OV",
+    "ru": "Тёмно-коричневый (Murillo)",
+    "hex": "#7A5238"
+   },
+   "optionRaw": "DISPLAY+21\"WHEEL+OV(3,170,000)",
+   "options": [
+    {
+     "key": "DISPLAY",
+     "ru": "Экран для пассажира 10.9″"
+    },
+    {
+     "key": "21\"WHEEL",
+     "ru": "21-дюймовые диски Audi Sport"
+    },
+    {
+     "key": "OV",
+     "ru": "Пакет коричневых сидений Murillo Brown"
+    }
+   ],
+   "optionPrice": 3170000,
+   "basePrice": 77900000,
+   "totalPrice": 81070000,
+   "priceVerified": true,
+   "qty": 2,
+   "id": 100
+  },
+  {
+   "model": "Q5",
+   "trim": "Q5 40 TFSI qu S-line",
+   "year": 2026,
+   "ext": {
+    "code": "2Y2Y",
+    "ru": "Ледниковый белый",
+    "hex": "#E9EBEB"
+   },
+   "int": {
+    "code": "FW",
+    "ru": "Чёрный",
+    "hex": "#17171B"
+   },
+   "optionRaw": "DISPLAY+LIGHT(4,080,000)",
+   "options": [
+    {
+     "key": "DISPLAY",
+     "ru": "Экран для пассажира 10.9″"
+    },
+    {
+     "key": "LIGHT",
+     "ru": "Пакет света Matrix LED + OLED"
+    }
+   ],
+   "optionPrice": 4080000,
+   "basePrice": 77900000,
+   "totalPrice": 81980000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 101
+  },
+  {
+   "model": "Q5",
+   "trim": "Q5 40 TFSI qu S-line",
+   "year": 2026,
+   "ext": {
+    "code": "6Y6Y",
+    "ru": "Серый Дайтона",
+    "hex": "#6D7175"
+   },
+   "int": {
+    "code": "II",
+    "ru": "Жемчужно-бежевый",
+    "hex": "#D7C8AE"
+   },
+   "optionRaw": "DISPLAY+LIGHT(4,080,000)",
+   "options": [
+    {
+     "key": "DISPLAY",
+     "ru": "Экран для пассажира 10.9″"
+    },
+    {
+     "key": "LIGHT",
+     "ru": "Пакет света Matrix LED + OLED"
+    }
+   ],
+   "optionPrice": 4080000,
+   "basePrice": 77900000,
+   "totalPrice": 81980000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 102
+  },
+  {
+   "model": "Q5",
+   "trim": "Q5 40 TFSI qu S-line",
+   "year": 2026,
+   "ext": {
+    "code": "0E0E",
+    "ru": "Чёрный мифос",
+    "hex": "#1B1B1E"
+   },
+   "int": {
+    "code": "FW",
+    "ru": "Чёрный",
+    "hex": "#17171B"
+   },
+   "optionRaw": "DISPLAY+LIGHT(4,080,000)",
+   "options": [
+    {
+     "key": "DISPLAY",
+     "ru": "Экран для пассажира 10.9″"
+    },
+    {
+     "key": "LIGHT",
+     "ru": "Пакет света Matrix LED + OLED"
+    }
+   ],
+   "optionPrice": 4080000,
+   "basePrice": 77900000,
+   "totalPrice": 81980000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 103
+  },
+  {
+   "model": "Q5",
+   "trim": "Q5 45 TFSI qu S-line",
+   "year": 2026,
+   "ext": {
+    "code": "2Y2Y",
+    "ru": "Ледниковый белый",
+    "hex": "#E9EBEB"
+   },
+   "int": {
+    "code": "FW",
+    "ru": "Чёрный",
+    "hex": "#17171B"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 85900000,
+   "totalPrice": 85900000,
+   "priceVerified": true,
+   "qty": 2,
+   "id": 104
+  },
+  {
+   "model": "Q5",
+   "trim": "Q5 45 TFSI qu S-line",
+   "year": 2026,
+   "ext": {
+    "code": "2D2D",
+    "ru": "Синий Наварра",
+    "hex": "#2A4A7B"
+   },
+   "int": {
+    "code": "FW",
+    "ru": "Чёрный",
+    "hex": "#17171B"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 85900000,
+   "totalPrice": 85900000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 105
+  },
+  {
+   "model": "Q5",
+   "trim": "Q5 45 TFSI qu S-line",
+   "year": 2026,
+   "ext": {
+    "code": "0E0E",
+    "ru": "Чёрный мифос",
+    "hex": "#1B1B1E"
+   },
+   "int": {
+    "code": "II",
+    "ru": "Жемчужно-бежевый",
+    "hex": "#D7C8AE"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 85900000,
+   "totalPrice": 85900000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 106
+  },
+  {
+   "model": "Q5",
+   "trim": "Q5 45 TFSI qu S-line",
+   "year": 2026,
+   "ext": {
+    "code": "6Y6Y",
+    "ru": "Серый Дайтона",
+    "hex": "#6D7175"
+   },
+   "int": {
+    "code": "OV",
+    "ru": "Тёмно-коричневый (Murillo)",
+    "hex": "#7A5238"
+   },
+   "optionRaw": "OV(440,000)",
+   "options": [
+    {
+     "key": "OV",
+     "ru": "Пакет коричневых сидений Murillo Brown"
+    }
+   ],
+   "optionPrice": 440000,
+   "basePrice": 85900000,
+   "totalPrice": 86340000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 107
+  },
+  {
+   "model": "Q5",
+   "trim": "Q5 Sportback 40 TFSI qu Advanced",
+   "year": 2026,
+   "ext": {
+    "code": "2Y2Y",
+    "ru": "Ледниковый белый",
+    "hex": "#E9EBEB"
+   },
+   "int": {
+    "code": "FW",
+    "ru": "Чёрный",
+    "hex": "#17171B"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 72900000,
+   "totalPrice": 72900000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 108
+  },
+  {
+   "model": "Q5",
+   "trim": "Q5 Sportback 40 TFSI qu Advanced",
+   "year": 2026,
+   "ext": {
+    "code": "0E0E",
+    "ru": "Чёрный мифос",
+    "hex": "#1B1B1E"
+   },
+   "int": {
+    "code": "II",
+    "ru": "Жемчужно-бежевый",
+    "hex": "#D7C8AE"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 72900000,
+   "totalPrice": 72900000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 109
+  },
+  {
+   "model": "Q5",
+   "trim": "Q5 Sportback 40 TFSI qu S-line",
+   "year": 2026,
+   "ext": {
+    "code": "2Y2Y",
+    "ru": "Ледниковый белый",
+    "hex": "#E9EBEB"
+   },
+   "int": {
+    "code": "FW",
+    "ru": "Чёрный",
+    "hex": "#17171B"
+   },
+   "optionRaw": "DISPLAY(1,360,000)",
+   "options": [
+    {
+     "key": "DISPLAY",
+     "ru": "Экран для пассажира 10.9″"
+    }
+   ],
+   "optionPrice": 1360000,
+   "basePrice": 80900000,
+   "totalPrice": 82260000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 110
+  },
+  {
+   "model": "Q5",
+   "trim": "Q5 Sportback 40 TFSI qu S-line",
+   "year": 2026,
+   "ext": {
+    "code": "0E0E",
+    "ru": "Чёрный мифос",
+    "hex": "#1B1B1E"
+   },
+   "int": {
+    "code": "II",
+    "ru": "Жемчужно-бежевый",
+    "hex": "#D7C8AE"
+   },
+   "optionRaw": "DISPLAY+21\"WHEEL(2,680,000)",
+   "options": [
+    {
+     "key": "DISPLAY",
+     "ru": "Экран для пассажира 10.9″"
+    },
+    {
+     "key": "21\"WHEEL",
+     "ru": "21-дюймовые диски Audi Sport"
+    }
+   ],
+   "optionPrice": 2680000,
+   "basePrice": 80900000,
+   "totalPrice": 83580000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 111
+  },
+  {
+   "model": "Q5",
+   "trim": "Q5 Sportback 40 TFSI qu S-line",
+   "year": 2026,
+   "ext": {
+    "code": "2Y2Y",
+    "ru": "Ледниковый белый",
+    "hex": "#E9EBEB"
+   },
+   "int": {
+    "code": "OV",
+    "ru": "Тёмно-коричневый (Murillo)",
+    "hex": "#7A5238"
+   },
+   "optionRaw": "DISPLAY+21\"WHEEL+OV(3,110,000)",
+   "options": [
+    {
+     "key": "DISPLAY",
+     "ru": "Экран для пассажира 10.9″"
+    },
+    {
+     "key": "21\"WHEEL",
+     "ru": "21-дюймовые диски Audi Sport"
+    },
+    {
+     "key": "OV",
+     "ru": "Пакет коричневых сидений Murillo Brown"
+    }
+   ],
+   "optionPrice": 3110000,
+   "basePrice": 80900000,
+   "totalPrice": 84010000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 112
+  },
+  {
+   "model": "Q7",
+   "trim": "Q7 50 TDI qu",
+   "year": 2026,
+   "ext": {
+    "code": "2Y2Y",
+    "ru": "Ледниковый белый",
+    "hex": "#E9EBEB"
+   },
+   "int": {
+    "code": "MP",
+    "ru": "Чёрный",
+    "hex": "#17171B"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 118000000,
+   "totalPrice": 118000000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 113
+  },
+  {
+   "model": "Q7",
+   "trim": "Q7 50 TDI qu",
+   "year": 2026,
+   "ext": {
+    "code": "3M3M",
+    "ru": "Серый Самурай",
+    "hex": "#6B6E70"
+   },
+   "int": {
+    "code": "MP",
+    "ru": "Чёрный",
+    "hex": "#17171B"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 118000000,
+   "totalPrice": 118000000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 114
+  },
+  {
+   "model": "Q7",
+   "trim": "Q7 55 TFSI qu Premium",
+   "year": 2026,
+   "ext": {
+    "code": "2Y2Y",
+    "ru": "Ледниковый белый",
+    "hex": "#E9EBEB"
+   },
+   "int": {
+    "code": "OQ",
+    "ru": "Серый (Rotor)",
+    "hex": "#6E7276"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 126400000,
+   "totalPrice": 126400000,
+   "priceVerified": true,
+   "qty": 3,
+   "id": 115
+  },
+  {
+   "model": "Q7",
+   "trim": "Q7 55 TFSI qu Premium",
+   "year": 2026,
+   "ext": {
+    "code": "6Y6Y",
+    "ru": "Серый Дайтона",
+    "hex": "#6D7175"
+   },
+   "int": {
+    "code": "EI",
+    "ru": "Чёрный",
+    "hex": "#17171B"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 126400000,
+   "totalPrice": 126400000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 116
+  },
+  {
+   "model": "Q7",
+   "trim": "Q7 55 TFSI qu Premium",
+   "year": 2026,
+   "ext": {
+    "code": "0E0E",
+    "ru": "Чёрный мифос",
+    "hex": "#1B1B1E"
+   },
+   "int": {
+    "code": "OQ",
+    "ru": "Серый (Rotor)",
+    "hex": "#6E7276"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 126400000,
+   "totalPrice": 126400000,
+   "priceVerified": true,
+   "qty": 3,
+   "id": 117
+  },
+  {
+   "model": "Q7",
+   "trim": "Q7 55 TFSI qu Premium",
+   "year": 2026,
+   "ext": {
+    "code": "0E0E",
+    "ru": "Чёрный мифос",
+    "hex": "#1B1B1E"
+   },
+   "int": {
+    "code": "EI",
+    "ru": "Чёрный",
+    "hex": "#17171B"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 126400000,
+   "totalPrice": 126400000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 118
+  },
+  {
+   "model": "RS3",
+   "trim": "RS3",
+   "year": 2026,
+   "ext": {
+    "code": "7R7R",
+    "ru": "Зелёный Кьялами",
+    "hex": "#629F2E"
+   },
+   "int": {
+    "code": "TG",
+    "ru": "Чёрный с красной строчкой",
+    "hex": "#17171B"
+   },
+   "optionRaw": "CARBON EDITION(5,010,000)",
+   "options": [
+    {
+     "key": "CARBON EDITION",
+     "ru": "Пакет Carbon Edition"
+    }
+   ],
+   "optionPrice": 5010000,
+   "basePrice": 83600000,
+   "totalPrice": 88610000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 119
+  },
+  {
+   "model": "RSQ8",
+   "trim": "RSQ8 performance",
+   "year": 2025,
+   "ext": {
+    "code": "2Y2Y",
+    "ru": "Ледниковый белый",
+    "hex": "#E9EBEB"
+   },
+   "int": {
+    "code": "AR",
+    "ru": "Чёрный с красной строчкой",
+    "hex": "#17171B"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 198800000,
+   "totalPrice": 198800000,
+   "priceVerified": true,
+   "qty": 2,
+   "id": 120
+  },
+  {
+   "model": "RSQ8",
+   "trim": "RSQ8 performance",
+   "year": 2026,
+   "ext": {
+    "code": "2Y2Y",
+    "ru": "Ледниковый белый",
+    "hex": "#E9EBEB"
+   },
+   "int": {
+    "code": "AR",
+    "ru": "Чёрный с красной строчкой",
+    "hex": "#17171B"
+   },
+   "optionRaw": "",
+   "options": [],
+   "optionPrice": 0,
+   "basePrice": 198800000,
+   "totalPrice": 198800000,
+   "priceVerified": true,
+   "qty": 1,
+   "id": 121
+  }
+ ]
+}
