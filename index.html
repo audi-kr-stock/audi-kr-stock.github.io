@@ -4,26 +4,28 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Audi Korea · В наличии</title>
-<meta name="description" content="Автомобили Audi в наличии с немедленной выдачей в Корее: комплектации, цвета, опции и цены в вонах. Обновляется ежедневно.">
+<meta name="description" content="Автомобили Audi в наличии с немедленной выдачей в Корее: комплектации, цвета и опции. Каталог и комплектации Audi 2026 — PDF. Обновляется ежедневно.">
 <meta name="theme-color" content="#111216">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Audi Korea · В наличии">
 <meta property="og:title" content="Audi Korea · В наличии">
-<meta property="og:description" content="Актуальный складской запас Audi в Корее с немедленной выдачей: комплектации, цвета, опции и цены. Обновляется ежедневно.">
+<meta property="og:description" content="Актуальный складской запас Audi в Корее с немедленной выдачей: комплектации, цвета и опции. Каталог и комплектации Audi 2026 — PDF.">
 <meta property="og:url" content="https://audi-kr-stock.github.io/">
 <meta property="og:locale" content="ru_RU">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23111216'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%23e0001b' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23111216'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%23BB0A30' stroke-width='3'/%3E%3C/svg%3E">
 <style>
   :root{
-    --bg:#f4f2ed;
-    --panel:#ffffff;
+    --bg:#F8F7F4;
+    --panel:#FFFFFF;
+    --panel-warm:#FBFAF7;
     --ink:#141518;
-    --ink2:#3c3f46;
-    --muted:#74777f;
-    --line:#e6e2d9;
-    --line2:#efebe3;
-    --red:#c40018;
-    --red-dark:#9c0013;
+    --ink2:#3C3F46;
+    --muted:#74777F;
+    --line:#E6E2D9;
+    --line2:#EFEBE3;
+    --red:#BB0A30;
+    --red-dark:#960823;
+    --red-soft:#FBECEF;
     --radius:18px;
     --shadow:0 1px 2px rgba(17,18,22,.04), 0 8px 24px rgba(17,18,22,.05);
   }
@@ -33,245 +35,276 @@
     margin:0;
     background:var(--bg);
     color:var(--ink);
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Liberation Sans","Noto Sans",sans-serif;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans","Liberation Sans",sans-serif;
     font-size:16px;
     line-height:1.45;
     -webkit-font-smoothing:antialiased;
   }
-  button,input,select{font-family:inherit}
-  .wrap{max-width:1180px;margin:0 auto;padding:14px 14px 56px}
-  @media(min-width:720px){ .wrap{padding:28px 24px 72px} }
+  button,input{font-family:inherit}
+  .wrap{max-width:860px;margin:0 auto;padding:10px 14px 40px}
+  @media(min-width:720px){ .wrap{padding:24px 24px 56px} }
 
-  /* ---------- Hero ---------- */
+  /* ---------- Compact hero ---------- */
   .hero{
     position:relative;
     overflow:hidden;
     background:radial-gradient(120% 130% at 100% 0%, #2b0a10 0%, #15161b 46%, #101115 100%);
     color:#fff;
-    border-radius:24px;
-    padding:22px 20px 20px;
-    box-shadow:0 18px 40px rgba(15,16,20,.18);
+    border-radius:20px;
+    padding:14px 16px 14px;
+    box-shadow:0 14px 32px rgba(15,16,20,.16);
   }
-  @media(min-width:720px){ .hero{padding:34px 34px 28px} }
+  @media(min-width:720px){ .hero{padding:22px 26px 20px;border-radius:24px} }
   .hero::after{
-    content:"";position:absolute;right:-90px;top:-100px;width:280px;height:280px;border-radius:50%;
-    background:radial-gradient(circle, rgba(196,0,24,.40), rgba(196,0,24,0) 68%);
+    content:"";position:absolute;right:-90px;top:-110px;width:260px;height:260px;border-radius:50%;
+    background:radial-gradient(circle, rgba(187,10,48,.42), rgba(187,10,48,0) 68%);
     pointer-events:none;
   }
-  .hero-top{display:flex;align-items:center;gap:10px;position:relative;z-index:1}
-  .rings{width:64px;height:23px;display:block;color:#e0001b;flex:0 0 auto}
+  .hero-top{display:flex;align-items:center;gap:8px;position:relative;z-index:1}
+  .rings{width:42px;height:15px;display:block;color:#e0001b;flex:0 0 auto}
+  @media(min-width:720px){ .rings{width:52px;height:18px} }
   .kicker{
-    font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
-    color:rgba(255,255,255,.60);
+    font-size:.62rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;
+    color:rgba(255,255,255,.60);white-space:nowrap;
   }
+  @media(min-width:720px){ .kicker{font-size:.7rem} }
   .hero h1{
     position:relative;z-index:1;
-    margin:14px 0 10px;
-    font-size:clamp(2rem, 7.6vw, 3.35rem);
-    line-height:1.03;
-    letter-spacing:-.03em;
+    margin:8px 0 0;
+    font-size:clamp(1.5rem, 6.4vw, 2.5rem);
+    line-height:1.06;
+    letter-spacing:-.028em;
     font-weight:800;
   }
   .hero h1 span{color:#ff4b5e;white-space:nowrap}
-  .hero .lead{
+  .hero-lead{
     position:relative;z-index:1;
-    margin:0;
-    max-width:620px;
-    color:rgba(255,255,255,.74);
-    font-size:.95rem;
-    line-height:1.55;
+    margin:4px 0 0;
+    color:rgba(255,255,255,.70);
+    font-size:.78rem;
+    line-height:1.4;
   }
-  .stats{
+  @media(min-width:720px){ .hero-lead{font-size:.88rem} }
+  .hero-meta{
     position:relative;z-index:1;
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:10px;
-    margin-top:20px;
+    display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;
+    margin-top:10px;
   }
   .stat{
-    background:rgba(255,255,255,.07);
-    border:1px solid rgba(255,255,255,.11);
-    border-radius:14px;
-    padding:11px 14px 12px;
-    min-width:0;
-  }
-  .stat-wide{grid-column:1 / -1}
-  @media(min-width:720px){
-    .stats{grid-template-columns:auto auto auto;max-width:820px}
-    .stat-wide{grid-column:auto}
-  }
-  .stat-k{
-    display:block;
-    font-size:.72rem;
-    font-weight:700;
-    letter-spacing:.08em;
-    text-transform:uppercase;
-    color:rgba(255,255,255,.56);
-    margin-bottom:4px;
-  }
-  .stat-k.plain{text-transform:none;letter-spacing:.02em;font-size:.76rem}
-  .stat-v{
-    display:block;
-    font-size:1.5rem;
-    font-weight:800;
-    letter-spacing:-.02em;
-    line-height:1.18;
-    font-variant-numeric:tabular-nums;
+    display:inline-flex;align-items:baseline;gap:4px;
+    padding:3px 10px;border-radius:999px;
+    background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.12);
+    font-size:.72rem;font-weight:600;color:rgba(255,255,255,.72);
     white-space:nowrap;
   }
-  .stat-v .unit{font-size:.72em;font-weight:700;margin-left:3px;color:rgba(255,255,255,.76)}
-  .stat-v.date{font-size:1.02rem;font-weight:700;letter-spacing:0;white-space:normal}
+  .stat b{font-size:.86rem;font-weight:800;color:#fff;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+  .updated{
+    margin-left:auto;
+    font-size:.66rem;color:rgba(255,255,255,.55);
+    white-space:nowrap;font-variant-numeric:tabular-nums;
+  }
+  @media(max-width:379px){ .updated{margin-left:0;flex-basis:100%} }
 
-  /* ---------- Price note ---------- */
-  .note{
-    margin:14px 0 0;
-    padding:11px 14px;
-    border:1px solid var(--line);
-    border-left:3px solid var(--red);
-    background:#fbfaf7;
-    border-radius:10px;
-    font-size:.8rem;
-    line-height:1.58;
-    color:var(--ink2);
-  }
-  .note b{color:var(--ink);font-weight:700}
-
-  /* ---------- Controls ---------- */
-  .controls{margin-top:18px}
-  .search{position:relative}
-  .search svg{
-    position:absolute;left:14px;top:50%;transform:translateY(-50%);
-    width:18px;height:18px;color:#8d9097;pointer-events:none;
-  }
-  .search input{
-    width:100%;height:48px;
-    border:1px solid var(--line);border-radius:14px;background:var(--panel);
-    padding:0 14px 0 42px;
-    font-size:1rem;color:var(--ink);outline:none;
-    box-shadow:var(--shadow);
-    -webkit-appearance:none;appearance:none;
-  }
-  .search input::placeholder{color:#999ca3}
-  .search input:focus{border-color:var(--ink);box-shadow:0 0 0 3px rgba(17,18,22,.08)}
-
-  .chips{
-    display:flex;gap:8px;overflow-x:auto;
-    padding:12px 2px 4px;margin:0 -2px;
-    scrollbar-width:none;-webkit-overflow-scrolling:touch;
-  }
-  .chips::-webkit-scrollbar{display:none}
-  .chip{
-    flex:0 0 auto;
-    display:inline-flex;align-items:center;gap:6px;
-    height:38px;padding:0 14px;
-    border:1px solid var(--line);background:var(--panel);border-radius:999px;
-    font-size:.86rem;font-weight:700;color:var(--ink2);
-    cursor:pointer;white-space:nowrap;
-    transition:background .12s ease,color .12s ease,border-color .12s ease;
-  }
-  .chip .n{font-weight:600;font-size:.76rem;color:var(--muted);font-variant-numeric:tabular-nums}
-  .chip:hover{border-color:#c9c4b8}
-  .chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
-  .chip.on .n{color:rgba(255,255,255,.68)}
-
-  .toolbar{
-    display:flex;flex-wrap:wrap;gap:10px;align-items:center;
-    justify-content:space-between;margin-top:8px;
-  }
-  .seg{display:inline-flex;background:#e8e4db;border-radius:12px;padding:3px;gap:2px}
-  .seg button{
-    border:0;background:transparent;height:34px;padding:0 12px;border-radius:9px;
-    font-size:.8rem;font-weight:700;color:var(--ink2);cursor:pointer;white-space:nowrap;
-  }
-  .seg button.on{background:var(--panel);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.09)}
-  .sort{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;color:var(--muted);font-weight:600}
-  .sort-box{position:relative;display:inline-flex}
-  .sort-box select{
-    height:40px;border:1px solid var(--line);border-radius:12px;background:var(--panel);
-    padding:0 34px 0 12px;
-    font-size:.84rem;font-weight:700;color:var(--ink);
-    -webkit-appearance:none;appearance:none;cursor:pointer;outline:none;
-  }
-  .sort-box select:focus{border-color:var(--ink)}
-  .sort-box::after{
-    content:"";position:absolute;right:14px;top:50%;
-    width:7px;height:7px;border-right:2px solid var(--ink2);border-bottom:2px solid var(--ink2);
-    transform:translateY(-68%) rotate(45deg);pointer-events:none;
-  }
-
-  .result{
-    margin:12px 2px 10px;
-    font-size:.82rem;color:var(--muted);
-    font-variant-numeric:tabular-nums;
-  }
-  .result b{color:var(--ink);font-weight:700}
-
-  /* ---------- Cards ---------- */
-  .cards{display:grid;grid-template-columns:1fr;gap:12px}
-  @media(min-width:760px){ .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px} }
-  .card{
-    display:flex;flex-direction:column;min-width:0;
+  /* ---------- PDF download card ---------- */
+  .pdf-card{
+    display:grid;
+    grid-template-columns:auto minmax(0,1fr);
+    align-items:center;
+    gap:10px 12px;
+    margin-top:10px;
+    padding:13px 14px 14px;
     background:var(--panel);
     border:1px solid var(--line);
     border-radius:var(--radius);
-    padding:15px 15px 13px;
     box-shadow:var(--shadow);
+    text-decoration:none;
+    color:inherit;
+    transition:border-color .15s ease, box-shadow .15s ease, transform .15s ease;
   }
-  .card-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
-  .model-badge{
-    display:inline-flex;align-items:center;height:26px;padding:0 10px;border-radius:8px;
-    background:#f0ede6;color:var(--ink);
-    font-size:.72rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap;
+  .pdf-card:hover{border-color:#CFC9BC;box-shadow:0 2px 4px rgba(17,18,22,.05),0 12px 28px rgba(17,18,22,.08)}
+  .pdf-card:active{transform:scale(.995)}
+  .pdf-ico{
+    width:40px;height:40px;border-radius:11px;
+    background:var(--ink);color:#fff;
+    display:flex;align-items:center;justify-content:center;
+    flex:0 0 auto;
+  }
+  .pdf-ico svg{width:20px;height:20px;display:block}
+  .pdf-text{min-width:0}
+  .pdf-title{
+    display:block;
+    font-size:.94rem;font-weight:800;letter-spacing:-.012em;line-height:1.25;
+    color:var(--ink);
+  }
+  .pdf-sub{
+    display:block;margin-top:2px;
+    font-size:.76rem;color:var(--muted);line-height:1.35;
+  }
+  .pdf-btn{
+    grid-column:1 / -1;
+    display:inline-flex;align-items:center;justify-content:center;gap:7px;
+    height:38px;border-radius:11px;
+    background:var(--red);color:#fff;
+    font-size:.84rem;font-weight:700;letter-spacing:.01em;
+  }
+  .pdf-btn svg{width:15px;height:15px;display:block}
+  .pdf-card:hover .pdf-btn{background:var(--red-dark)}
+  @media(min-width:640px){
+    .pdf-card{grid-template-columns:auto minmax(0,1fr) auto;padding:14px 18px;border-radius:20px}
+    .pdf-ico{width:44px;height:44px;border-radius:12px}
+    .pdf-title{font-size:1.02rem}
+    .pdf-btn{grid-column:auto;height:42px;padding:0 20px;font-size:.86rem}
+  }
+
+  /* ---------- Search & filters ---------- */
+  .controls{margin-top:10px}
+  .search{position:relative}
+  .search svg{
+    position:absolute;left:13px;top:50%;transform:translateY(-50%);
+    width:17px;height:17px;color:#8d9097;pointer-events:none;
+  }
+  .search input{
+    width:100%;height:42px;
+    border:1px solid var(--line);border-radius:13px;background:var(--panel);
+    padding:0 12px 0 38px;
+    font-size:.94rem;color:var(--ink);outline:none;
+    box-shadow:var(--shadow);
+    -webkit-appearance:none;appearance:none;
+  }
+  .search input::placeholder{color:#989ba2}
+  .search input:focus{border-color:var(--ink);box-shadow:0 0 0 3px rgba(17,18,22,.08)}
+  .search input::-webkit-search-cancel-button{cursor:pointer}
+
+  .toolbar{
+    display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:2px 10px;
+    margin-top:8px;
+  }
+  .seg{display:inline-flex;background:#ECE8DF;border-radius:11px;padding:3px;gap:2px}
+  .seg button{
+    border:0;background:transparent;height:30px;padding:0 11px;border-radius:8px;
+    font-size:.78rem;font-weight:700;color:var(--ink2);cursor:pointer;white-space:nowrap;
+  }
+  .seg button.on{background:var(--panel);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.1)}
+  .toggle-all{
+    border:0;background:none;padding:6px 2px;
+    font-size:.78rem;font-weight:700;color:var(--ink2);
+    text-decoration:underline;text-decoration-color:#C6C0B2;text-underline-offset:3px;
+    cursor:pointer;white-space:nowrap;
+  }
+  .toggle-all:hover{color:var(--ink)}
+
+  .result{
+    display:none;
+    margin:8px 2px 0;
+    font-size:.76rem;color:var(--muted);
+    font-variant-numeric:tabular-nums;
+  }
+  .result.show{display:block}
+  .result b{color:var(--ink);font-weight:700}
+
+  /* ---------- Model accordion ---------- */
+  .list{
+    margin-top:8px;
+    background:var(--panel);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    box-shadow:var(--shadow);
+    overflow:hidden;
+  }
+  .m + .m{border-top:1px solid var(--line2)}
+  .m-head{
+    width:100%;height:41px;
+    display:flex;align-items:center;justify-content:space-between;gap:10px;
+    padding:0 14px;
+    border:0;background:transparent;
+    cursor:pointer;text-align:left;
+    -webkit-tap-highlight-color:transparent;
+    transition:background .12s ease;
+  }
+  @media(min-width:720px){ .m-head{height:46px;padding:0 18px} }
+  .m-head:hover{background:#FCFBF8}
+  .m.open > .m-head{background:var(--panel-warm)}
+  .m-name{
+    font-size:.98rem;font-weight:800;letter-spacing:-.01em;line-height:1;
+    color:var(--ink);white-space:nowrap;
+  }
+  @media(min-width:720px){ .m-name{font-size:1.04rem} }
+  .m-right{display:inline-flex;align-items:center;gap:8px;flex:0 0 auto}
+  .m-badge{
+    display:inline-flex;align-items:center;height:23px;padding:0 9px;border-radius:999px;
+    background:#F2EEE5;color:var(--ink2);
+    font-size:.74rem;font-weight:700;
+    font-variant-numeric:tabular-nums;white-space:nowrap;
+    transition:background .12s ease,color .12s ease;
+  }
+  .m.open .m-badge{background:var(--red-soft);color:var(--red-dark)}
+  .chev{
+    width:15px;height:15px;flex:0 0 auto;
+    color:#9A9CA2;
+    transition:transform .18s ease,color .18s ease;
+  }
+  .m.open .chev{transform:rotate(180deg);color:var(--red)}
+
+  .m-panel{
+    background:var(--panel-warm);
+    border-top:1px solid var(--line2);
+  }
+  .stock-row{padding:9px 14px 10px}
+  @media(min-width:720px){ .stock-row{padding:10px 18px 11px} }
+  .stock-row + .stock-row{border-top:1px solid #F0ECE4}
+  .row-top{display:flex;align-items:baseline;gap:7px;min-width:0}
+  .trim{
+    font-size:.89rem;font-weight:700;letter-spacing:-.006em;line-height:1.3;
+    color:var(--ink);min-width:0;overflow-wrap:anywhere;
+  }
+  @media(min-width:720px){ .trim{font-size:.94rem} }
+  .year{
+    flex:0 0 auto;
+    font-size:.74rem;font-weight:600;color:var(--muted);
+    font-variant-numeric:tabular-nums;
   }
   .qty{
-    display:inline-flex;align-items:center;height:26px;padding:0 10px;border-radius:999px;
-    background:#fdeef0;border:1px solid #f5d1d7;color:var(--red-dark);
-    font-size:.76rem;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums;
+    flex:0 0 auto;margin-left:auto;
+    display:inline-flex;align-items:center;
+    font-size:.71rem;font-weight:700;
+    color:var(--red-dark);background:var(--red-soft);
+    border:1px solid #F3D0D7;border-radius:999px;
+    padding:1px 8px;line-height:1.5;
+    font-variant-numeric:tabular-nums;white-space:nowrap;
   }
-  .trim{margin:0 0 1px;font-size:1.1rem;line-height:1.26;font-weight:800;letter-spacing:-.015em}
-  .sub{margin:0 0 10px;font-size:.78rem;color:var(--muted)}
-  .colors{
-    display:grid;gap:5px;
-    margin:0 0 11px;padding:9px 11px;
-    background:#faf8f4;border:1px solid var(--line2);border-radius:12px;
+  .row-colors{
+    display:flex;flex-wrap:wrap;gap:3px 14px;
+    margin-top:4px;
+    font-size:.78rem;line-height:1.4;color:var(--ink2);
   }
-  .color{display:flex;align-items:center;gap:7px;flex-wrap:wrap;font-size:.82rem;min-width:0}
+  .clr{display:inline-flex;align-items:center;gap:5px;min-width:0}
   .dot{
-    flex:0 0 auto;width:14px;height:14px;border-radius:50%;
-    box-shadow:inset 0 0 0 1px rgba(0,0,0,.2), 0 0 0 1px rgba(255,255,255,.8);
+    width:11px;height:11px;border-radius:50%;flex:0 0 auto;
+    box-shadow:inset 0 0 0 1px rgba(0,0,0,.18);
   }
-  .c-k{color:var(--muted);font-size:.76rem}
-  .c-v{font-weight:700;color:var(--ink);overflow-wrap:anywhere}
-
-  .price{margin-top:auto;border-top:1px dashed var(--line);padding-top:9px}
-  .prow{
-    display:flex;align-items:baseline;justify-content:space-between;gap:12px;
-    padding:2px 0;font-size:.84rem;font-variant-numeric:tabular-nums;
+  .clr-k{
+    flex:0 0 auto;
+    font-size:.62rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+    color:var(--muted);
   }
-  .prow .k{color:var(--muted);font-size:.78rem;font-weight:600;white-space:nowrap}
-  .prow .val{color:var(--ink);font-weight:700;white-space:nowrap;text-align:right}
-  .prow.opt .val{color:var(--ink2);font-weight:600}
-  .prow.opt .none{color:var(--muted);font-weight:500}
-  .prow.total{border-top:1px solid var(--line);margin-top:6px;padding-top:8px}
-  .prow.total .k{color:var(--ink);font-size:.84rem;font-weight:800}
-  .prow.total .val{font-size:1.2rem;font-weight:800;letter-spacing:-.02em}
-  .opt-list{list-style:none;margin:2px 0 4px;padding:0;display:flex;flex-direction:column;gap:3px}
-  .opt-list li{position:relative;padding-left:12px;font-size:.78rem;line-height:1.38;color:var(--ink2)}
-  .opt-list li::before{
-    content:"";position:absolute;left:1px;top:.5em;width:4px;height:4px;border-radius:50%;background:var(--red);
+  .clr-v{font-weight:600;color:var(--ink2);overflow-wrap:anywhere}
+  .opts{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+  .opt{
+    display:inline-flex;align-items:center;
+    padding:2px 7px;border-radius:6px;
+    background:var(--panel);border:1px solid var(--line);
+    font-size:.71rem;font-weight:600;line-height:1.4;color:var(--ink2);
+    overflow-wrap:anywhere;
   }
 
-  .state{
-    grid-column:1 / -1;
-    padding:36px 16px;text-align:center;color:var(--muted);font-size:.9rem;
-  }
+  .state{padding:30px 16px;text-align:center;color:var(--muted);font-size:.88rem}
 
   /* ---------- Footer ---------- */
   .foot{
-    margin:28px 2px 0;padding-top:14px;border-top:1px solid var(--line);
-    color:var(--muted);font-size:.75rem;line-height:1.65;
+    margin:18px 2px 0;padding-top:12px;border-top:1px solid var(--line);
+    color:var(--muted);font-size:.72rem;line-height:1.6;
   }
-  .foot p{margin:0 0 4px}
+  .foot p{margin:0}
 </style>
 </head>
 <body>
@@ -290,27 +323,35 @@
       <span class="kicker">Audi Korea · складской запас</span>
     </div>
     <h1>Audi Korea · <span>В наличии</span></h1>
-    <p class="lead">Автомобили в наличии с немедленной выдачей в Корее. Актуальный список комплектаций, цветов, опций и цен.</p>
-    <div class="stats">
-      <div class="stat">
-        <span class="stat-k">В наличии</span>
-        <span class="stat-v"><span id="statUnits">—</span><span class="unit">шт.</span></span>
-      </div>
-      <div class="stat">
-        <span class="stat-k">Модели</span>
-        <span class="stat-v" id="statModels">—</span>
-      </div>
-      <div class="stat stat-wide">
-        <span class="stat-k plain">Обновлено:</span>
-        <span class="stat-v date" id="statUpdated">—</span>
-      </div>
+    <p class="hero-lead">Автомобили в наличии с немедленной выдачей в Корее.</p>
+    <div class="hero-meta">
+      <span class="stat"><b id="statUnits">—</b> шт. в наличии</span>
+      <span class="stat" id="statModels">—</span>
+      <span class="updated">Обновлено: <span id="statUpdated">—</span></span>
     </div>
   </header>
 
-  <p class="note">
-    <b>О ценах.</b> Базовая цена — рекомендованная розничная цена Audi Korea с учётом НДС и 5% индивидуального потребительского налога.
-    Стоимость опций указана по актуальному стоку. <b>Итого</b> = базовая цена + опции; суммы даны для ориентира до применения индивидуальных условий и промоакций.
-  </p>
+  <a class="pdf-card" href="./Audi_Approach_Book_2026_RU.pdf" download="Audi_Approach_Book_2026_RU.pdf" type="application/pdf">
+    <span class="pdf-ico" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 3v11"/>
+        <path d="M7.5 10.2 12 14.7l4.5-4.5"/>
+        <path d="M4.5 19.5h15"/>
+      </svg>
+    </span>
+    <span class="pdf-text">
+      <span class="pdf-title">Каталог и комплектации Audi 2026</span>
+      <span class="pdf-sub">Полный обзор моделей quattro · PDF</span>
+    </span>
+    <span class="pdf-btn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 3v11"/>
+        <path d="M7.5 10.2 12 14.7l4.5-4.5"/>
+        <path d="M4.5 19.5h15"/>
+      </svg>
+      Скачать PDF
+    </span>
+  </a>
 
   <section class="controls" aria-label="Поиск и фильтры">
     <div class="search">
@@ -320,38 +361,23 @@
       </svg>
       <input id="search" type="search" placeholder="Поиск: модель, цвет, опция" autocomplete="off" aria-label="Поиск: модель, цвет, опция">
     </div>
-
-    <div class="chips" id="modelChips" role="group" aria-label="Модель"></div>
-
     <div class="toolbar">
       <div class="seg" id="optFilter" role="group" aria-label="Фильтр по опциям">
         <button type="button" data-opt="all" class="on" aria-pressed="true">Все</button>
         <button type="button" data-opt="with" aria-pressed="false">С опциями</button>
         <button type="button" data-opt="without" aria-pressed="false">Без опций</button>
       </div>
-      <label class="sort">
-        <span>Сортировка</span>
-        <span class="sort-box">
-          <select id="sort" aria-label="Сортировка">
-            <option value="model">По модели</option>
-            <option value="priceAsc">Цена ↑</option>
-            <option value="priceDesc">Цена ↓</option>
-            <option value="qty">Больше в наличии</option>
-          </select>
-        </span>
-      </label>
+      <button type="button" class="toggle-all" id="toggleAll" aria-label="Развернуть все модели">Развернуть все</button>
     </div>
-
-    <p class="result" id="resultLine" aria-live="polite"></p>
+    <p class="result" id="result" aria-live="polite"></p>
   </section>
 
-  <main class="cards" id="cards">
+  <main class="list" id="list" aria-label="Модели в наличии">
     <div class="state">Загрузка данных…</div>
   </main>
 
   <footer class="foot">
-    <p>Данные обновляются ежедневно около 09:00 (KST). Наличие и цены могут измениться в любой момент.</p>
-    <p>Цены указаны в корейских вонах (₩) с учётом НДС. Базовая цена — рекомендованная розничная цена Audi Korea с 5% индивидуальным потребительским налогом; стоимость опций — по данным актуального стока.</p>
+    <p>Данные обновляются ежедневно около 09:00 (KST). Наличие может измениться в любой момент.</p>
   </footer>
 
 </div>
@@ -361,9 +387,11 @@
   'use strict';
 
   var DATA = null;
+  var MODELS = [];
   var GROUPS = [];
+  var BY_MODEL = {};
   var RANK = {};
-  var state = { q: '', model: 'all', opt: 'all', sort: 'model' };
+  var state = { q: '', opt: 'all', open: {} };
 
   var $ = function (sel) { return document.querySelector(sel); };
 
@@ -373,9 +401,8 @@
     });
   }
 
-  function fmtWon(n) {
-    if (n == null || isNaN(n)) return 'Цена по запросу';
-    return String(Math.round(Number(n))).replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' ₩';
+  function num(n) {
+    return String(Math.round(Number(n) || 0)).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
   }
 
   function plural(n, one, few, many) {
@@ -385,163 +412,166 @@
     return many;
   }
 
-  function searchText(g) {
-    var opts = g.options.map(function (o) { return o.ru; }).join(' ');
-    return [g.model, g.trim, String(g.year), g.year + ' г.', g.ext.ru, g.int.ru, opts].join(' ').toLowerCase();
+  function optNames(g) {
+    return (g.options || []).map(function (o) { return o.name || o.ru || o.key || ''; });
   }
 
-  function matchesBase(g, q) {
-    if (state.opt === 'with' && g.options.length === 0) return false;
-    if (state.opt === 'without' && g.options.length > 0) return false;
+  function searchText(g) {
+    return [g.model, g.trim, String(g.year), g.ext.ru, g.ext.code, g.int.ru, g.int.code]
+      .concat(optNames(g))
+      .join(' ')
+      .toLowerCase();
+  }
+
+  function matches(g, q) {
+    if (state.opt === 'with' && (!g.options || g.options.length === 0)) return false;
+    if (state.opt === 'without' && g.options && g.options.length > 0) return false;
     if (q && searchText(g).indexOf(q) === -1) return false;
     return true;
   }
 
-  function byModel(a, b) {
+  function isFiltering() {
+    return state.q.trim() !== '' || state.opt !== 'all';
+  }
+
+  function cmpRows(a, b) {
     var ra = RANK[a.model] == null ? 99 : RANK[a.model];
     var rb = RANK[b.model] == null ? 99 : RANK[b.model];
     if (ra !== rb) return ra - rb;
     if (a.model !== b.model) return a.model < b.model ? -1 : 1;
     if (a.trim !== b.trim) return a.trim < b.trim ? -1 : 1;
     if (a.year !== b.year) return a.year - b.year;
-    var ta = a.totalPrice == null ? Infinity : a.totalPrice;
-    var tb = b.totalPrice == null ? Infinity : b.totalPrice;
-    if (ta !== tb) return ta - tb;
+    if (b.qty !== a.qty) return b.qty - a.qty;
     if (a.ext.ru !== b.ext.ru) return a.ext.ru < b.ext.ru ? -1 : 1;
     if (a.int.ru !== b.int.ru) return a.int.ru < b.int.ru ? -1 : 1;
-    var oa = a.optionPrice == null ? Infinity : a.optionPrice;
-    var ob = b.optionPrice == null ? Infinity : b.optionPrice;
-    return oa - ob;
-  }
-
-  function sorter() {
-    if (state.sort === 'priceAsc') {
-      return function (a, b) {
-        var ta = a.totalPrice == null ? Infinity : a.totalPrice;
-        var tb = b.totalPrice == null ? Infinity : b.totalPrice;
-        return (ta - tb) || byModel(a, b);
-      };
-    }
-    if (state.sort === 'priceDesc') {
-      return function (a, b) {
-        var ta = a.totalPrice == null ? -Infinity : a.totalPrice;
-        var tb = b.totalPrice == null ? -Infinity : b.totalPrice;
-        return (tb - ta) || byModel(a, b);
-      };
-    }
-    if (state.sort === 'qty') {
-      return function (a, b) { return (b.qty - a.qty) || byModel(a, b); };
-    }
-    return byModel;
-  }
-
-  function quantityOf(list) {
-    return list.reduce(function (sum, g) { return sum + g.qty; }, 0);
+    var oa = optNames(a).join(' + '), ob = optNames(b).join(' + ');
+    return oa < ob ? -1 : (oa > ob ? 1 : 0);
   }
 
   function renderHero() {
     var m = DATA.meta;
-    $('#statUnits').textContent = String(m.totalUnits);
+    $('#statUnits').textContent = num(m.totalUnits);
     $('#statModels').textContent = m.models.length + ' ' + plural(m.models.length, 'модель', 'модели', 'моделей');
     $('#statUpdated').textContent = m.updated;
   }
 
-  function renderModelChips() {
-    var q = state.q.trim().toLowerCase();
-    var baseList = GROUPS.filter(function (g) { return matchesBase(g, q); });
-    var counts = {};
-    baseList.forEach(function (g) { counts[g.model] = (counts[g.model] || 0) + g.qty; });
-
-    var html = '';
-    var allUnits = quantityOf(baseList);
-    html += chipHTML('all', 'Все', allUnits);
-    DATA.meta.models.forEach(function (m) {
-      html += chipHTML(m.id, m.id, counts[m.id] || 0);
-    });
-    $('#modelChips').innerHTML = html;
-
-    Array.prototype.forEach.call($('#modelChips').querySelectorAll('.chip'), function (btn) {
-      btn.addEventListener('click', function () {
-        state.model = btn.getAttribute('data-model');
-        render();
-      });
-    });
-  }
-
-  function chipHTML(id, label, units) {
-    var on = state.model === id ? ' on' : '';
-    return '<button type="button" class="chip' + on + '" data-model="' + esc(id) + '" aria-pressed="' + (on ? 'true' : 'false') + '">' +
-      esc(label) + '<span class="n">' + units + '</span></button>';
-  }
-
-  function cardHTML(g) {
-    var hasOpts = g.options.length > 0;
-    var optVal;
-    if (!hasOpts) {
-      optVal = '<span class="val none">Без опций</span>';
-    } else if (g.optionPrice === 0) {
-      optVal = '<span class="val">без доплаты</span>';
-    } else {
-      optVal = '<span class="val">+' + fmtWon(g.optionPrice) + '</span>';
+  function rowHTML(g) {
+    var opts = '';
+    if (g.options && g.options.length) {
+      opts = '<div class="opts">' + g.options.map(function (o) {
+        return '<span class="opt">' + esc(o.name || o.ru || o.key) + '</span>';
+      }).join('') + '</div>';
     }
-    var optList = hasOpts
-      ? '<ul class="opt-list">' + g.options.map(function (o) { return '<li>' + esc(o.ru) + '</li>'; }).join('') + '</ul>'
-      : '';
-    var baseVal = g.priceVerified ? fmtWon(g.basePrice) : 'Цена по запросу';
-    var totalVal = g.priceVerified ? fmtWon(g.totalPrice) : 'Цена по запросу';
-
-    return '<article class="card">' +
-      '<div class="card-head">' +
-        '<span class="model-badge">' + esc(g.model) + '</span>' +
-        '<span class="qty">В наличии: ' + g.qty + ' шт.</span>' +
+    return '<div class="stock-row">' +
+      '<div class="row-top">' +
+        '<span class="trim">' + esc(g.trim) + '</span>' +
+        '<span class="year">' + esc(g.year) + '</span>' +
+        '<span class="qty">' + num(g.qty) + ' шт.</span>' +
       '</div>' +
-      '<h2 class="trim">' + esc(g.trim) + '</h2>' +
-      '<p class="sub">' + esc(g.year) + ' г.</p>' +
-      '<div class="colors">' +
-        '<div class="color"><span class="dot" style="background:' + esc(g.ext.hex) + '"></span>' +
-          '<span class="c-k">Цвет кузова</span><span class="c-v">' + esc(g.ext.ru) + '</span></div>' +
-        '<div class="color"><span class="dot" style="background:' + esc(g.int.hex) + '"></span>' +
-          '<span class="c-k">Цвет салона</span><span class="c-v">' + esc(g.int.ru) + '</span></div>' +
+      '<div class="row-colors">' +
+        '<span class="clr"><span class="dot" style="background:' + esc(g.ext.hex) + '"></span>' +
+          '<span class="clr-k">Кузов</span><span class="clr-v">' + esc(g.ext.ru) + '</span></span>' +
+        '<span class="clr"><span class="dot" style="background:' + esc(g.int.hex) + '"></span>' +
+          '<span class="clr-k">Салон</span><span class="clr-v">' + esc(g.int.ru) + '</span></span>' +
       '</div>' +
-      '<div class="price">' +
-        '<div class="prow"><span class="k">Базовая цена</span><span class="val">' + esc(baseVal) + '</span></div>' +
-        '<div class="prow opt"><span class="k">Опции</span>' + optVal + '</div>' +
-        optList +
-        '<div class="prow total"><span class="k">Итого</span><span class="val">' + esc(totalVal) + '</span></div>' +
-      '</div>' +
-    '</article>';
+      opts +
+    '</div>';
   }
 
-  function renderCards() {
+  function visibleData() {
     var q = state.q.trim().toLowerCase();
-    var list = GROUPS.filter(function (g) {
-      if (state.model !== 'all' && g.model !== state.model) return false;
-      return matchesBase(g, q);
+    var filtering = isFiltering();
+    var out = [];
+    MODELS.forEach(function (m) {
+      var all = BY_MODEL[m.id] || [];
+      var rows = all.filter(function (g) { return matches(g, q); });
+      if (filtering && rows.length === 0) return;
+      var units = rows.reduce(function (sum, g) { return sum + g.qty; }, 0);
+      out.push({ model: m, rows: rows, units: units });
     });
-    list.sort(sorter());
+    return out;
+  }
 
-    var cardsEl = $('#cards');
+  function sectionHTML(v, index) {
+    var id = v.model.id;
+    var open = state.open[id] === true;
+    var pid = 'panel-' + index;
+    var hid = 'head-' + index;
+    return '<section class="m' + (open ? ' open' : '') + '" data-model="' + esc(id) + '">' +
+      '<button class="m-head" type="button" id="' + hid + '" aria-expanded="' + (open ? 'true' : 'false') + '" aria-controls="' + pid + '">' +
+        '<span class="m-name">' + esc(id) + '</span>' +
+        '<span class="m-right">' +
+          '<span class="m-badge">' + num(v.units) + ' шт.</span>' +
+          '<svg class="chev" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 5.8 8 10.3l4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>' +
+        '</span>' +
+      '</button>' +
+      '<div class="m-panel" id="' + pid + '" role="region" aria-labelledby="' + hid + '"' + (open ? '' : ' hidden') + '>' +
+        v.rows.map(rowHTML).join('') +
+      '</div>' +
+    '</section>';
+  }
+
+  function updateToggleAll() {
+    var btn = $('#toggleAll');
+    var list = visibleData();
     if (!list.length) {
-      cardsEl.innerHTML = '<div class="state">Ничего не найдено. Измените запрос или фильтры.</div>';
-    } else {
-      cardsEl.innerHTML = list.map(cardHTML).join('');
+      btn.hidden = true;
+      btn.textContent = 'Развернуть все';
+      return;
     }
-
-    var units = quantityOf(list);
-    $('#resultLine').innerHTML = 'Показано: <b>' + list.length + '</b> ' +
-      plural(list.length, 'позиция', 'позиции', 'позиций') +
-      ' · <b>' + units + '</b> шт.';
+    btn.hidden = false;
+    var anyClosed = list.some(function (v) { return state.open[v.model.id] !== true; });
+    btn.textContent = anyClosed ? 'Развернуть все' : 'Свернуть все';
+    btn.setAttribute('aria-label', anyClosed ? 'Развернуть все модели' : 'Свернуть все модели');
   }
 
-  function render() {
-    renderModelChips();
-    renderCards();
+  function renderList() {
+    var list = visibleData();
+    var listEl = $('#list');
+    if (!list.length) {
+      listEl.innerHTML = '<div class="state">Ничего не найдено. Измените запрос или фильтры.</div>';
+    } else {
+      listEl.innerHTML = list.map(sectionHTML).join('');
+    }
+    var resEl = $('#result');
+    if (isFiltering()) {
+      var units = list.reduce(function (s, v) { return s + v.units; }, 0);
+      var groups = list.reduce(function (s, v) { return s + v.rows.length; }, 0);
+      resEl.innerHTML = 'Найдено: <b>' + groups + '</b> ' +
+        plural(groups, 'позиция', 'позиции', 'позиций') +
+        ' · <b>' + num(units) + '</b> шт.';
+      resEl.classList.add('show');
+    } else {
+      resEl.innerHTML = '';
+      resEl.classList.remove('show');
+    }
+    updateToggleAll();
+  }
+
+  function openModelsForFilter() {
+    if (!isFiltering()) { state.open = {}; return; }
+    var q = state.q.trim().toLowerCase();
+    MODELS.forEach(function (m) {
+      var rows = (BY_MODEL[m.id] || []).filter(function (g) { return matches(g, q); });
+      state.open[m.id] = rows.length > 0;
+    });
+  }
+
+  function setOpen(section, open) {
+    var id = section.getAttribute('data-model');
+    state.open[id] = open;
+    section.classList.toggle('open', open);
+    var head = section.querySelector('.m-head');
+    var panel = section.querySelector('.m-panel');
+    head.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if (open) { panel.removeAttribute('hidden'); } else { panel.setAttribute('hidden', ''); }
   }
 
   function bind() {
     $('#search').addEventListener('input', function (e) {
       state.q = e.target.value || '';
-      render();
+      openModelsForFilter();
+      renderList();
     });
 
     Array.prototype.forEach.call($('#optFilter').querySelectorAll('button'), function (btn) {
@@ -552,22 +582,41 @@
           b.classList.toggle('on', on);
           b.setAttribute('aria-pressed', on ? 'true' : 'false');
         });
-        render();
+        openModelsForFilter();
+        renderList();
       });
     });
 
-    $('#sort').addEventListener('change', function (e) {
-      state.sort = e.target.value;
-      renderCards();
+    $('#toggleAll').addEventListener('click', function () {
+      var list = visibleData();
+      var anyClosed = list.some(function (v) { return state.open[v.model.id] !== true; });
+      Array.prototype.forEach.call(document.querySelectorAll('#list .m'), function (section) {
+        setOpen(section, anyClosed);
+      });
+      updateToggleAll();
+    });
+
+    $('#list').addEventListener('click', function (e) {
+      var head = e.target && e.target.closest ? e.target.closest('.m-head') : null;
+      if (!head) return;
+      var section = head.parentNode;
+      var id = section.getAttribute('data-model');
+      setOpen(section, state.open[id] !== true);
+      updateToggleAll();
     });
   }
 
   function init() {
-    DATA.meta.models.forEach(function (m, i) { RANK[m.id] = i; });
-    GROUPS = DATA.groups.slice();
+    MODELS = DATA.meta.models.slice();
+    MODELS.forEach(function (m, i) { RANK[m.id] = i; });
+    GROUPS = DATA.groups.slice().sort(cmpRows);
+    GROUPS.forEach(function (g) {
+      if (!BY_MODEL[g.model]) BY_MODEL[g.model] = [];
+      BY_MODEL[g.model].push(g);
+    });
     renderHero();
     bind();
-    render();
+    renderList();
   }
 
   fetch('./stock.json', { cache: 'no-store' })
@@ -580,7 +629,7 @@
       init();
     })
     .catch(function (err) {
-      $('#cards').innerHTML = '<div class="state">Не удалось загрузить данные о наличии. Обновите страницу.</div>';
+      $('#list').innerHTML = '<div class="state">Не удалось загрузить данные о наличии. Обновите страницу.</div>';
       console.error(err);
     });
 })();
