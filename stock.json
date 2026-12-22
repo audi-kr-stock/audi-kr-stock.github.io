@@ -159,7 +159,7 @@
    "options": [
     {
      "key": "IP",
-     "ru": "Пакет коричневых сидений Nutmeg Brown"
+     "ru": "Nutmeg Brown Seat Package"
     }
    ],
    "optionPrice": 410000,
@@ -187,7 +187,7 @@
    "options": [
     {
      "key": "IP",
-     "ru": "Пакет коричневых сидений Nutmeg Brown"
+     "ru": "Nutmeg Brown Seat Package"
     }
    ],
    "optionPrice": 410000,
@@ -215,11 +215,11 @@
    "options": [
     {
      "key": "HEAD-UP",
-     "ru": "Проекционный дисплей (HUD)"
+     "ru": "Head-up Display (HUD)"
     },
     {
      "key": "DISPLAY",
-     "ru": "Экран для пассажира 10.9″"
+     "ru": "Passenger Display 10.9\""
     }
    ],
    "optionPrice": 2810000,
@@ -339,7 +339,7 @@
    "options": [
     {
      "key": "IP",
-     "ru": "Пакет коричневых сидений Nutmeg Brown"
+     "ru": "Nutmeg Brown Seat Package"
     }
    ],
    "optionPrice": 410000,
@@ -367,7 +367,7 @@
    "options": [
     {
      "key": "IP",
-     "ru": "Пакет коричневых сидений Nutmeg Brown"
+     "ru": "Nutmeg Brown Seat Package"
     }
    ],
    "optionPrice": 410000,
@@ -395,7 +395,7 @@
    "options": [
     {
      "key": "IP",
-     "ru": "Пакет коричневых сидений Nutmeg Brown"
+     "ru": "Nutmeg Brown Seat Package"
     }
    ],
    "optionPrice": 410000,
@@ -423,7 +423,7 @@
    "options": [
     {
      "key": "DISPLAY",
-     "ru": "Экран для пассажира 10.9″"
+     "ru": "Passenger Display 10.9\""
     }
    ],
    "optionPrice": 1230000,
@@ -451,7 +451,7 @@
    "options": [
     {
      "key": "DISPLAY",
-     "ru": "Экран для пассажира 10.9″"
+     "ru": "Passenger Display 10.9\""
     }
    ],
    "optionPrice": 1260000,
@@ -479,7 +479,7 @@
    "options": [
     {
      "key": "DISPLAY",
-     "ru": "Экран для пассажира 10.9″"
+     "ru": "Passenger Display 10.9\""
     }
    ],
    "optionPrice": 1260000,
@@ -507,7 +507,7 @@
    "options": [
     {
      "key": "DISPLAY",
-     "ru": "Экран для пассажира 10.9″"
+     "ru": "Passenger Display 10.9\""
     }
    ],
    "optionPrice": 1260000,
@@ -535,11 +535,11 @@
    "options": [
     {
      "key": "DISPLAY",
-     "ru": "Экран для пассажира 10.9″"
+     "ru": "Passenger Display 10.9\""
     },
     {
      "key": "IP",
-     "ru": "Пакет коричневых сидений Nutmeg Brown"
+     "ru": "Nutmeg Brown Seat Package"
     }
    ],
    "optionPrice": 1630000,
@@ -567,11 +567,11 @@
    "options": [
     {
      "key": "DISPLAY",
-     "ru": "Экран для пассажира 10.9″"
+     "ru": "Passenger Display 10.9\""
     },
     {
      "key": "IP",
-     "ru": "Пакет коричневых сидений Nutmeg Brown"
+     "ru": "Nutmeg Brown Seat Package"
     }
    ],
    "optionPrice": 1670000,
@@ -599,11 +599,11 @@
    "options": [
     {
      "key": "DISPLAY",
-     "ru": "Экран для пассажира 10.9″"
+     "ru": "Passenger Display 10.9\""
     },
     {
      "key": "IP",
-     "ru": "Пакет коричневых сидений Nutmeg Brown"
+     "ru": "Nutmeg Brown Seat Package"
     }
    ],
    "optionPrice": 1670000,
@@ -647,7 +647,7 @@
    },
    "int": {
     "code": "GX",
-    "ru": "Чёрный (S line)",
+    "ru": "Чёрный (S-line)",
     "hex": "#17171B"
    },
    "optionRaw": "",
@@ -670,14 +670,14 @@
    },
    "int": {
     "code": "GX",
-    "ru": "Чёрный (S line)",
+    "ru": "Чёрный (S-line)",
     "hex": "#17171B"
    },
    "optionRaw": "DISPLAY(1,480,000)",
    "options": [
     {
      "key": "DISPLAY",
-     "ru": "Экран для пассажира 10.9″"
+     "ru": "Passenger Display 10.9\""
     }
    ],
    "optionPrice": 1480000,
@@ -843,7 +843,7 @@
    "options": [
     {
      "key": "IP",
-     "ru": "Пакет коричневых сидений Nutmeg Brown"
+     "ru": "Nutmeg Brown Seat Package"
     }
    ],
    "optionPrice": 530000,
@@ -871,7 +871,7 @@
    "options": [
     {
      "key": "IP",
-     "ru": "Пакет коричневых сидений Nutmeg Brown"
+     "ru": "Nutmeg Brown Seat Package"
     }
    ],
    "optionPrice": 530000,
@@ -899,7 +899,7 @@
    "options": [
     {
      "key": "DISPLAY",
-     "ru": "Экран для пассажира 10.9″"
+     "ru": "Passenger Display 10.9\""
     }
    ],
    "optionPrice": 1480000,
@@ -927,7 +927,7 @@
    "options": [
     {
      "key": "DISPLAY",
-     "ru": "Экран для пассажира 10.9″"
+     "ru": "Passenger Display 10.9\""
     }
    ],
    "optionPrice": 1480000,
@@ -955,7 +955,7 @@
    "options": [
     {
      "key": "DISPLAY",
-     "ru": "Экран для пассажира 10.9″"
+     "ru": "Passenger Display 10.9\""
     }
    ],
    "optionPrice": 1480000,
@@ -983,7 +983,7 @@
    "options": [
     {
      "key": "DISPLAY",
-     "ru": "Экран для пассажира 10.9″"
+     "ru": "Passenger Display 10.9\""
     }
    ],
    "optionPrice": 1480000,
@@ -1011,7 +1011,7 @@
    "options": [
     {
      "key": "DISPLAY",
-     "ru": "Экран для пассажира 10.9″"
+     "ru": "Passenger Display 10.9\""
     }
    ],
    "optionPrice": 1480000,
@@ -1039,11 +1039,11 @@
    "options": [
     {
      "key": "DISPLAY",
-     "ru": "Экран для пассажира 10.9″"
+     "ru": "Passenger Display 10.9\""
     },
     {
      "key": "IP",
-     "ru": "Пакет коричневых сидений Nutmeg Brown"
+     "ru": "Nutmeg Brown Seat Package"
     }
    ],
    "optionPrice": 1970000,
@@ -1071,11 +1071,11 @@
    "options": [
     {
      "key": "DISPLAY",
-     "ru": "Экран для пассажира 10.9″"
+     "ru": "Passenger Display 10.9\""
     },
     {
      "key": "IP",
-     "ru": "Пакет коричневых сидений Nutmeg Brown"
+     "ru": "Nutmeg Brown Seat Package"
     }
    ],
    "optionPrice": 2010000,
@@ -1103,11 +1103,11 @@
    "options": [
     {
      "key": "DISPLAY",
-     "ru": "Экран для пассажира 10.9″"
+     "ru": "Passenger Display 10.9\""
     },
     {
      "key": "IP",
-     "ru": "Пакет коричневых сидений Nutmeg Brown"
+     "ru": "Nutmeg Brown Seat Package"
     }
    ],
    "optionPrice": 2010000,
@@ -1174,14 +1174,14 @@
    },
    "int": {
     "code": "GX",
-    "ru": "Чёрный (S line)",
+    "ru": "Чёрный (S-line)",
     "hex": "#17171B"
    },
    "optionRaw": "DISPLAY(1,450,000)",
    "options": [
     {
      "key": "DISPLAY",
-     "ru": "Экран для пассажира 10.9″"
+     "ru": "Passenger Display 10.9\""
     }
    ],
    "optionPrice": 1450000,
@@ -1202,14 +1202,14 @@
    },
    "int": {
     "code": "GX",
-    "ru": "Чёрный (S line)",
+    "ru": "Чёрный (S-line)",
     "hex": "#17171B"
    },
    "optionRaw": "DISPLAY(1,480,000)",
    "options": [
     {
      "key": "DISPLAY",
-     "ru": "Экран для пассажира 10.9″"
+     "ru": "Passenger Display 10.9\""
     }
    ],
    "optionPrice": 1480000,
@@ -1230,14 +1230,14 @@
    },
    "int": {
     "code": "GX",
-    "ru": "Чёрный (S line)",
+    "ru": "Чёрный (S-line)",
     "hex": "#17171B"
    },
    "optionRaw": "DISPLAY(1,480,000)",
    "options": [
     {
      "key": "DISPLAY",
-     "ru": "Экран для пассажира 10.9″"
+     "ru": "Passenger Display 10.9\""
     }
    ],
    "optionPrice": 1480000,
@@ -1258,14 +1258,14 @@
    },
    "int": {
     "code": "GX",
-    "ru": "Чёрный (S line)",
+    "ru": "Чёрный (S-line)",
     "hex": "#17171B"
    },
    "optionRaw": "DISPLAY(1,480,000)",
    "options": [
     {
      "key": "DISPLAY",
-     "ru": "Экран для пассажира 10.9″"
+     "ru": "Passenger Display 10.9\""
     }
    ],
    "optionPrice": 1480000,
@@ -1286,14 +1286,14 @@
    },
    "int": {
     "code": "GX",
-    "ru": "Чёрный (S line)",
+    "ru": "Чёрный (S-line)",
     "hex": "#17171B"
    },
    "optionRaw": "DISPLAY(1,450,000)",
    "options": [
     {
      "key": "DISPLAY",
-     "ru": "Экран для пассажира 10.9″"
+     "ru": "Passenger Display 10.9\""
     }
    ],
    "optionPrice": 1450000,
@@ -1314,14 +1314,14 @@
    },
    "int": {
     "code": "GX",
-    "ru": "Чёрный (S line)",
+    "ru": "Чёрный (S-line)",
     "hex": "#17171B"
    },
    "optionRaw": "DISPLAY(1,450,000)",
    "options": [
     {
      "key": "DISPLAY",
-     "ru": "Экран для пассажира 10.9″"
+     "ru": "Passenger Display 10.9\""
     }
    ],
    "optionPrice": 1450000,
@@ -1342,14 +1342,14 @@
    },
    "int": {
     "code": "GX",
-    "ru": "Чёрный (S line)",
+    "ru": "Чёрный (S-line)",
     "hex": "#17171B"
    },
    "optionRaw": "DISPLAY(1,450,000)",
    "options": [
     {
      "key": "DISPLAY",
-     "ru": "Экран для пассажира 10.9″"
+     "ru": "Passenger Display 10.9\""
     }
    ],
    "optionPrice": 1450000,
@@ -1370,14 +1370,14 @@
    },
    "int": {
     "code": "GX",
-    "ru": "Чёрный (S line)",
+    "ru": "Чёрный (S-line)",
     "hex": "#17171B"
    },
    "optionRaw": "DISPLAY(1,450,000)",
    "options": [
     {
      "key": "DISPLAY",
-     "ru": "Экран для пассажира 10.9″"
+     "ru": "Passenger Display 10.9\""
     }
    ],
    "optionPrice": 1450000,
@@ -1398,14 +1398,14 @@
    },
    "int": {
     "code": "GX",
-    "ru": "Чёрный (S line)",
+    "ru": "Чёрный (S-line)",
     "hex": "#17171B"
    },
    "optionRaw": "21WHEEL(2,460,000)",
    "options": [
     {
      "key": "21WHEEL",
-     "ru": "21-дюймовые диски Audi Sport"
+     "ru": "21\" Audi Sport Wheels"
     }
    ],
    "optionPrice": 2460000,
@@ -1426,14 +1426,14 @@
    },
    "int": {
     "code": "GX",
-    "ru": "Чёрный (S line)",
+    "ru": "Чёрный (S-line)",
     "hex": "#17171B"
    },
    "optionRaw": "BLACK EDITION(8,000,000)",
    "options": [
     {
      "key": "BLACK EDITION",
-     "ru": "Пакет Black Edition"
+     "ru": "Black Edition Package"
     }
    ],
    "optionPrice": 8000000,
@@ -1454,14 +1454,14 @@
    },
    "int": {
     "code": "GX",
-    "ru": "Чёрный (S line)",
+    "ru": "Чёрный (S-line)",
     "hex": "#17171B"
    },
    "optionRaw": "BLACK EDITION(8,000,000)",
    "options": [
     {
      "key": "BLACK EDITION",
-     "ru": "Пакет Black Edition"
+     "ru": "Black Edition Package"
     }
    ],
    "optionPrice": 8000000,
@@ -1482,14 +1482,14 @@
    },
    "int": {
     "code": "GX",
-    "ru": "Чёрный (S line)",
+    "ru": "Чёрный (S-line)",
     "hex": "#17171B"
    },
    "optionRaw": "BLACK EDITION(8,000,000)",
    "options": [
     {
      "key": "BLACK EDITION",
-     "ru": "Пакет Black Edition"
+     "ru": "Black Edition Package"
     }
    ],
    "optionPrice": 8000000,
@@ -1510,14 +1510,14 @@
    },
    "int": {
     "code": "GX",
-    "ru": "Чёрный (S line)",
+    "ru": "Чёрный (S-line)",
     "hex": "#17171B"
    },
    "optionRaw": "BLACK EDITION(8,000,000)",
    "options": [
     {
      "key": "BLACK EDITION",
-     "ru": "Пакет Black Edition"
+     "ru": "Black Edition Package"
     }
    ],
    "optionPrice": 8000000,
@@ -1538,14 +1538,14 @@
    },
    "int": {
     "code": "GX",
-    "ru": "Чёрный (S line)",
+    "ru": "Чёрный (S-line)",
     "hex": "#17171B"
    },
    "optionRaw": "BLACK EDITION(8,000,000)",
    "options": [
     {
      "key": "BLACK EDITION",
-     "ru": "Пакет Black Edition"
+     "ru": "Black Edition Package"
     }
    ],
    "optionPrice": 8000000,
@@ -1566,7 +1566,7 @@
    },
    "int": {
     "code": "GX",
-    "ru": "Чёрный (S line)",
+    "ru": "Чёрный (S-line)",
     "hex": "#17171B"
    },
    "optionRaw": "",
@@ -1589,7 +1589,7 @@
    },
    "int": {
     "code": "GX",
-    "ru": "Чёрный (S line)",
+    "ru": "Чёрный (S-line)",
     "hex": "#17171B"
    },
    "optionRaw": "",
@@ -1612,7 +1612,7 @@
    },
    "int": {
     "code": "GX",
-    "ru": "Чёрный (S line)",
+    "ru": "Чёрный (S-line)",
     "hex": "#17171B"
    },
    "optionRaw": "",
@@ -1635,7 +1635,7 @@
    },
    "int": {
     "code": "GX",
-    "ru": "Чёрный (S line)",
+    "ru": "Чёрный (S-line)",
     "hex": "#17171B"
    },
    "optionRaw": "",
@@ -1658,7 +1658,7 @@
    },
    "int": {
     "code": "GX",
-    "ru": "Чёрный (S line)",
+    "ru": "Чёрный (S-line)",
     "hex": "#17171B"
    },
    "optionRaw": "",
@@ -1727,14 +1727,14 @@
    },
    "int": {
     "code": "KO",
-    "ru": "Чёрный (S line)",
+    "ru": "Чёрный (S-line)",
     "hex": "#17171B"
    },
    "optionRaw": "42T(0)",
    "options": [
     {
      "key": "42T",
-     "ru": "19-дюймовые диски Audi Sport 5-arm Dynamic"
+     "ru": "19\" Audi Sport 5-arm Dynamic Wheels"
     }
    ],
    "optionPrice": 0,
@@ -1755,7 +1755,7 @@
    },
    "int": {
     "code": "KO",
-    "ru": "Чёрный (S line)",
+    "ru": "Чёрный (S-line)",
     "hex": "#17171B"
    },
    "optionRaw": "",
@@ -1778,14 +1778,14 @@
    },
    "int": {
     "code": "KO",
-    "ru": "Чёрный (S line)",
+    "ru": "Чёрный (S-line)",
     "hex": "#17171B"
    },
    "optionRaw": "42T(0)",
    "options": [
     {
      "key": "42T",
-     "ru": "19-дюймовые диски Audi Sport 5-arm Dynamic"
+     "ru": "19\" Audi Sport 5-arm Dynamic Wheels"
     }
    ],
    "optionPrice": 0,
@@ -1806,7 +1806,7 @@
    },
    "int": {
     "code": "KO",
-    "ru": "Чёрный (S line)",
+    "ru": "Чёрный (S-line)",
     "hex": "#17171B"
    },
    "optionRaw": "",
@@ -1829,7 +1829,7 @@
    },
    "int": {
     "code": "KO",
-    "ru": "Чёрный (S line)",
+    "ru": "Чёрный (S-line)",
     "hex": "#17171B"
    },
    "optionRaw": "",
@@ -1852,14 +1852,14 @@
    },
    "int": {
     "code": "KO",
-    "ru": "Чёрный (S line)",
+    "ru": "Чёрный (S-line)",
     "hex": "#17171B"
    },
    "optionRaw": "42T(0)",
    "options": [
     {
      "key": "42T",
-     "ru": "19-дюймовые диски Audi Sport 5-arm Dynamic"
+     "ru": "19\" Audi Sport 5-arm Dynamic Wheels"
     }
    ],
    "optionPrice": 0,
@@ -1880,7 +1880,7 @@
    },
    "int": {
     "code": "KO",
-    "ru": "Чёрный (S line)",
+    "ru": "Чёрный (S-line)",
     "hex": "#17171B"
    },
    "optionRaw": "",
@@ -1903,14 +1903,14 @@
    },
    "int": {
     "code": "KO",
-    "ru": "Чёрный (S line)",
+    "ru": "Чёрный (S-line)",
     "hex": "#17171B"
    },
    "optionRaw": "42T(0)",
    "options": [
     {
      "key": "42T",
-     "ru": "19-дюймовые диски Audi Sport 5-arm Dynamic"
+     "ru": "19\" Audi Sport 5-arm Dynamic Wheels"
     }
    ],
    "optionPrice": 0,
@@ -2007,7 +2007,7 @@
    "options": [
     {
      "key": "JI",
-     "ru": "Пакет коричневых сидений Brown"
+     "ru": "Brown Seat Package"
     }
    ],
    "optionPrice": 380000,
@@ -2035,7 +2035,7 @@
    "options": [
     {
      "key": "JI",
-     "ru": "Пакет коричневых сидений Brown"
+     "ru": "Brown Seat Package"
     }
    ],
    "optionPrice": 380000,
@@ -2063,7 +2063,7 @@
    "options": [
     {
      "key": "JI",
-     "ru": "Пакет коричневых сидений Brown"
+     "ru": "Brown Seat Package"
     }
    ],
    "optionPrice": 380000,
@@ -2091,7 +2091,7 @@
    "options": [
     {
      "key": "JI",
-     "ru": "Пакет коричневых сидений Brown"
+     "ru": "Brown Seat Package"
     }
    ],
    "optionPrice": 390000,
@@ -2119,7 +2119,7 @@
    "options": [
     {
      "key": "JI",
-     "ru": "Пакет коричневых сидений Brown"
+     "ru": "Brown Seat Package"
     }
    ],
    "optionPrice": 390000,
@@ -2147,7 +2147,7 @@
    "options": [
     {
      "key": "JI",
-     "ru": "Пакет коричневых сидений Brown"
+     "ru": "Brown Seat Package"
     }
    ],
    "optionPrice": 390000,
@@ -2175,7 +2175,7 @@
    "options": [
     {
      "key": "JI",
-     "ru": "Пакет коричневых сидений Brown"
+     "ru": "Brown Seat Package"
     }
    ],
    "optionPrice": 390000,
@@ -2196,7 +2196,7 @@
    },
    "int": {
     "code": "KO",
-    "ru": "Чёрный (S line)",
+    "ru": "Чёрный (S-line)",
     "hex": "#17171B"
    },
    "optionRaw": "",
@@ -2219,7 +2219,7 @@
    },
    "int": {
     "code": "KO",
-    "ru": "Чёрный (S line)",
+    "ru": "Чёрный (S-line)",
     "hex": "#17171B"
    },
    "optionRaw": "",
@@ -2242,7 +2242,7 @@
    },
    "int": {
     "code": "KO",
-    "ru": "Чёрный (S line)",
+    "ru": "Чёрный (S-line)",
     "hex": "#17171B"
    },
    "optionRaw": "",
@@ -2265,7 +2265,7 @@
    },
    "int": {
     "code": "KO",
-    "ru": "Чёрный (S line)",
+    "ru": "Чёрный (S-line)",
     "hex": "#17171B"
    },
    "optionRaw": "",
@@ -2288,14 +2288,14 @@
    },
    "int": {
     "code": "KO",
-    "ru": "Чёрный (S line)",
+    "ru": "Чёрный (S-line)",
     "hex": "#17171B"
    },
    "optionRaw": "BLACK EDITION(980,000)",
    "options": [
     {
      "key": "BLACK EDITION",
-     "ru": "Пакет Black Edition"
+     "ru": "Black Edition Package"
     }
    ],
    "optionPrice": 980000,
@@ -2316,14 +2316,14 @@
    },
    "int": {
     "code": "KO",
-    "ru": "Чёрный (S line)",
+    "ru": "Чёрный (S-line)",
     "hex": "#17171B"
    },
    "optionRaw": "BLACK EDITION(1,000,000)",
    "options": [
     {
      "key": "BLACK EDITION",
-     "ru": "Пакет Black Edition"
+     "ru": "Black Edition Package"
     }
    ],
    "optionPrice": 1000000,
@@ -2344,14 +2344,14 @@
    },
    "int": {
     "code": "KO",
-    "ru": "Чёрный (S line)",
+    "ru": "Чёрный (S-line)",
     "hex": "#17171B"
    },
    "optionRaw": "BLACK EDITION(1,000,000)",
    "options": [
     {
      "key": "BLACK EDITION",
-     "ru": "Пакет Black Edition"
+     "ru": "Black Edition Package"
     }
    ],
    "optionPrice": 1000000,
@@ -2372,14 +2372,14 @@
    },
    "int": {
     "code": "KO",
-    "ru": "Чёрный (S line)",
+    "ru": "Чёрный (S-line)",
     "hex": "#17171B"
    },
    "optionRaw": "BLACK EDITION(1,000,000)",
    "options": [
     {
      "key": "BLACK EDITION",
-     "ru": "Пакет Black Edition"
+     "ru": "Black Edition Package"
     }
    ],
    "optionPrice": 1000000,
@@ -2400,14 +2400,14 @@
    },
    "int": {
     "code": "KO",
-    "ru": "Чёрный (S line)",
+    "ru": "Чёрный (S-line)",
     "hex": "#17171B"
    },
    "optionRaw": "BLACK EDITION(1,000,000)",
    "options": [
     {
      "key": "BLACK EDITION",
-     "ru": "Пакет Black Edition"
+     "ru": "Black Edition Package"
     }
    ],
    "optionPrice": 1000000,
@@ -2428,14 +2428,14 @@
    },
    "int": {
     "code": "KO",
-    "ru": "Чёрный (S line)",
+    "ru": "Чёрный (S-line)",
     "hex": "#17171B"
    },
    "optionRaw": "BLACK EDITION(1,000,000)",
    "options": [
     {
      "key": "BLACK EDITION",
-     "ru": "Пакет Black Edition"
+     "ru": "Black Edition Package"
     }
    ],
    "optionPrice": 1000000,
@@ -2463,7 +2463,7 @@
    "options": [
     {
      "key": "DISPLAY",
-     "ru": "Экран для пассажира 10.9″"
+     "ru": "Passenger Display 10.9\""
     }
    ],
    "optionPrice": 1360000,
@@ -2491,7 +2491,7 @@
    "options": [
     {
      "key": "DISPLAY",
-     "ru": "Экран для пассажира 10.9″"
+     "ru": "Passenger Display 10.9\""
     }
    ],
    "optionPrice": 1360000,
@@ -2519,7 +2519,7 @@
    "options": [
     {
      "key": "HEAD-UP",
-     "ru": "Проекционный дисплей (HUD)"
+     "ru": "Head-up Display (HUD)"
     }
    ],
    "optionPrice": 1680000,
@@ -2547,7 +2547,7 @@
    "options": [
     {
      "key": "HEAD-UP",
-     "ru": "Проекционный дисплей (HUD)"
+     "ru": "Head-up Display (HUD)"
     }
    ],
    "optionPrice": 1680000,
@@ -2575,11 +2575,11 @@
    "options": [
     {
      "key": "HEAD-UP",
-     "ru": "Проекционный дисплей (HUD)"
+     "ru": "Head-up Display (HUD)"
     },
     {
      "key": "OV",
-     "ru": "Пакет коричневых сидений Murillo Brown"
+     "ru": "Murillo Brown Seat Package"
     }
    ],
    "optionPrice": 2080000,
@@ -2607,11 +2607,11 @@
    "options": [
     {
      "key": "HEAD-UP",
-     "ru": "Проекционный дисплей (HUD)"
+     "ru": "Head-up Display (HUD)"
     },
     {
      "key": "OV",
-     "ru": "Пакет коричневых сидений Murillo Brown"
+     "ru": "Murillo Brown Seat Package"
     }
    ],
    "optionPrice": 2120000,
@@ -2639,11 +2639,11 @@
    "options": [
     {
      "key": "DISPLAY",
-     "ru": "Экран для пассажира 10.9″"
+     "ru": "Passenger Display 10.9\""
     },
     {
      "key": "21\"WHEEL",
-     "ru": "21-дюймовые диски Audi Sport"
+     "ru": "21\" Audi Sport Wheels"
     }
    ],
    "optionPrice": 2730000,
@@ -2671,15 +2671,15 @@
    "options": [
     {
      "key": "DISPLAY",
-     "ru": "Экран для пассажира 10.9″"
+     "ru": "Passenger Display 10.9\""
     },
     {
      "key": "21\"WHEEL",
-     "ru": "21-дюймовые диски Audi Sport"
+     "ru": "21\" Audi Sport Wheels"
     },
     {
      "key": "OV",
-     "ru": "Пакет коричневых сидений Murillo Brown"
+     "ru": "Murillo Brown Seat Package"
     }
    ],
    "optionPrice": 3170000,
@@ -2707,15 +2707,15 @@
    "options": [
     {
      "key": "DISPLAY",
-     "ru": "Экран для пассажира 10.9″"
+     "ru": "Passenger Display 10.9\""
     },
     {
      "key": "21\"WHEEL",
-     "ru": "21-дюймовые диски Audi Sport"
+     "ru": "21\" Audi Sport Wheels"
     },
     {
      "key": "OV",
-     "ru": "Пакет коричневых сидений Murillo Brown"
+     "ru": "Murillo Brown Seat Package"
     }
    ],
    "optionPrice": 3170000,
@@ -2743,11 +2743,11 @@
    "options": [
     {
      "key": "DISPLAY",
-     "ru": "Экран для пассажира 10.9″"
+     "ru": "Passenger Display 10.9\""
     },
     {
      "key": "LIGHT",
-     "ru": "Пакет света Matrix LED + OLED"
+     "ru": "Matrix LED & OLED Lighting Package"
     }
    ],
    "optionPrice": 4080000,
@@ -2775,11 +2775,11 @@
    "options": [
     {
      "key": "DISPLAY",
-     "ru": "Экран для пассажира 10.9″"
+     "ru": "Passenger Display 10.9\""
     },
     {
      "key": "LIGHT",
-     "ru": "Пакет света Matrix LED + OLED"
+     "ru": "Matrix LED & OLED Lighting Package"
     }
    ],
    "optionPrice": 4080000,
@@ -2807,11 +2807,11 @@
    "options": [
     {
      "key": "DISPLAY",
-     "ru": "Экран для пассажира 10.9″"
+     "ru": "Passenger Display 10.9\""
     },
     {
      "key": "LIGHT",
-     "ru": "Пакет света Matrix LED + OLED"
+     "ru": "Matrix LED & OLED Lighting Package"
     }
    ],
    "optionPrice": 4080000,
@@ -2908,7 +2908,7 @@
    "options": [
     {
      "key": "OV",
-     "ru": "Пакет коричневых сидений Murillo Brown"
+     "ru": "Murillo Brown Seat Package"
     }
    ],
    "optionPrice": 440000,
@@ -2982,7 +2982,7 @@
    "options": [
     {
      "key": "DISPLAY",
-     "ru": "Экран для пассажира 10.9″"
+     "ru": "Passenger Display 10.9\""
     }
    ],
    "optionPrice": 1360000,
@@ -3010,11 +3010,11 @@
    "options": [
     {
      "key": "DISPLAY",
-     "ru": "Экран для пассажира 10.9″"
+     "ru": "Passenger Display 10.9\""
     },
     {
      "key": "21\"WHEEL",
-     "ru": "21-дюймовые диски Audi Sport"
+     "ru": "21\" Audi Sport Wheels"
     }
    ],
    "optionPrice": 2680000,
@@ -3042,15 +3042,15 @@
    "options": [
     {
      "key": "DISPLAY",
-     "ru": "Экран для пассажира 10.9″"
+     "ru": "Passenger Display 10.9\""
     },
     {
      "key": "21\"WHEEL",
-     "ru": "21-дюймовые диски Audi Sport"
+     "ru": "21\" Audi Sport Wheels"
     },
     {
      "key": "OV",
-     "ru": "Пакет коричневых сидений Murillo Brown"
+     "ru": "Murillo Brown Seat Package"
     }
    ],
    "optionPrice": 3110000,
@@ -3216,7 +3216,7 @@
    "options": [
     {
      "key": "CARBON EDITION",
-     "ru": "Пакет Carbon Edition"
+     "ru": "Carbon Edition Package"
     }
    ],
    "optionPrice": 5010000,
